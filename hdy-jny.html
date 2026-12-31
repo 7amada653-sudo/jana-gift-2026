@@ -1,0 +1,1467 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>جواب مخصوص ليكي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=EB+Garamond:wght@500;600&family=Great+Vibes&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#2d080a;--wine2:#370e12;--stripe:#4a1218;--wine3:#5e1c21;
+  --cream:#f4eadb;--cream2:#e4d6c1;--ink:#3a0d12;--ink2:#5e1c21;
+  --rose:#8a3a3a;--heart:#b03040;--muted:#d8c3ac;--faint:#b08d7d;
+  --line:rgba(244,234,219,.35);--line2:rgba(244,234,219,.16);
+}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{margin:0;color:var(--cream);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.9;overflow-x:hidden;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 46px,rgba(94,28,33,.55) 46px 48px,transparent 48px 96px),
+    linear-gradient(180deg,var(--wine2),var(--wine) 40%,#240608);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.serif{font-family:"Amiri",serif;font-weight:700;line-height:1.6;margin:0}
+p{margin:0}
+button{font-family:inherit;cursor:pointer;min-height:44px;color:inherit}
+.script{font-family:"Great Vibes",cursive;font-weight:400;direction:ltr}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px 90px;position:relative;z-index:1}
+.paper{background:
+    radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.5),transparent 55%),
+    linear-gradient(165deg,#f8f0e0,var(--cream) 55%,var(--cream2));
+  color:var(--ink);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.torn{clip-path:polygon(0 6px,4% 2px,9% 7px,15% 3px,22% 8px,30% 2px,38% 6px,46% 3px,54% 8px,62% 2px,70% 7px,78% 3px,86% 8px,93% 2px,100% 6px,100% calc(100% - 6px),95% calc(100% - 2px),88% calc(100% - 8px),80% calc(100% - 3px),72% calc(100% - 7px),64% calc(100% - 2px),56% calc(100% - 8px),48% calc(100% - 3px),40% calc(100% - 7px),32% calc(100% - 2px),24% calc(100% - 8px),16% calc(100% - 3px),8% calc(100% - 7px),0 calc(100% - 4px))}
+.wine-btn{border:0;border-radius:999px;padding:12px 34px;font-size:16.5px;font-weight:700;color:var(--cream);min-height:52px;
+  background:linear-gradient(150deg,var(--rose),var(--wine3) 55%,#471418);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.wine-btn:active{transform:scale(.97)}
+.cream-btn{border:0;border-radius:999px;padding:12px 30px;font-size:16.5px;font-weight:700;color:var(--ink);min-height:52px;
+  background:linear-gradient(150deg,#fbf4e6,var(--cream2));box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.cream-btn:active{transform:scale(.97)}
+.ghost-btn{border:1px solid var(--line);background:rgba(244,234,219,.06);color:var(--cream);border-radius:999px;padding:11px 24px;font-size:15.5px;font-weight:600}
+.ghost-btn:active{transform:scale(.97)}
+.btn-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.seal{width:74px;height:74px;border-radius:47% 53% 50% 50%/52% 48% 53% 47%;display:flex;align-items:center;justify-content:center;
+  color:#f3d9c8;font-size:30px;line-height:1;
+  background:radial-gradient(circle at 34% 28%,#a85454,var(--rose) 34%,var(--wine3) 68%,#3d0f14);
+  box-shadow:inset 0 3px 7px rgba(255,220,200,.45),inset 0 -6px 12px rgba(0,0,0,.45),0 8px 18px rgba(0,0,0,.45)}
+.seal.small{width:46px;height:46px;font-size:19px}
+.stars{color:#e8cf9f;letter-spacing:6px;font-size:14px}
+.heart{color:var(--heart)}
+
+/* gate: cream envelope */
+body.locked{overflow:hidden}
+#gate{position:fixed;inset:0;z-index:50;display:flex;overflow-y:auto;padding:18px 14px;text-align:center;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 46px,rgba(94,28,33,.55) 46px 48px,transparent 48px 96px),
+    linear-gradient(180deg,var(--wine2),var(--wine));
+  transition:opacity .6s ease,visibility .6s}
+#gate.open{opacity:0;visibility:hidden}
+.envelope{width:min(440px,100%);margin:auto;border-radius:10px;padding:0 22px 26px;position:relative;overflow:hidden}
+.envelope .flap{height:84px;margin:0 -22px;background:linear-gradient(180deg,#efe1cb,var(--cream2));
+  clip-path:polygon(0 0,100% 0,50% 100%);border-bottom:1px solid rgba(94,28,33,.18)}
+.envelope .seal{width:60px;height:60px;font-size:25px;margin:-34px auto 0;position:relative;z-index:2}
+.envelope .script{font-size:34px;color:var(--ink2);margin-top:8px;line-height:1.25}
+.envelope h1{font-size:clamp(26px,7vw,34px);color:var(--ink)}
+.envelope .who{color:var(--ink2);font-weight:700}
+.envelope p{color:#6b3a3a;margin-top:6px;font-size:15px;line-height:1.75}
+/* on-screen number pad: the digits live in the page, no phone keyboard */
+.pin-dots{display:flex;gap:10px;justify-content:center;direction:ltr;margin:16px auto 4px;min-height:16px}
+.pin-dots i{width:13px;height:13px;border-radius:50%;border:2px solid rgba(94,28,33,.5);transition:background .18s,transform .18s}
+.pin-dots i.on{background:var(--wine3);border-color:var(--wine3);transform:scale(1.18)}
+.keypad{display:grid;grid-template-columns:repeat(3,72px);gap:10px;justify-content:center;direction:ltr;margin:14px auto 0}
+.key{height:56px;border-radius:50%/46%;border:1.5px solid rgba(94,28,33,.35);color:var(--ink2);
+  font-family:"EB Garamond",Georgia,serif;font-size:27px;font-weight:600;line-height:1;
+  background:radial-gradient(circle at 34% 26%,#fffaf0,var(--cream) 55%,var(--cream2));
+  box-shadow:0 5px 12px rgba(58,13,18,.22),inset 0 1px 0 rgba(255,255,255,.8);
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+.key:active{transform:scale(.93);background:radial-gradient(circle at 34% 26%,var(--cream2),#dcc7a8)}
+.key.fn{font-family:inherit;font-size:15px;font-weight:700;color:#7a4a44;border-style:dashed}
+.open-btn{margin-top:18px;letter-spacing:4px}
+.pass-hint{color:var(--heart);font-weight:700;margin-top:12px;min-height:30px;font-size:15px}
+.shake{animation:shake .45s ease}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-9px)}50%{transform:translateX(9px)}75%{transform:translateX(-6px)}}
+
+/* reveal: the envelope moment after the password */
+#reveal{position:fixed;inset:0;z-index:45;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:18px 10px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;overflow-y:auto;overflow-x:hidden;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 46px,rgba(94,28,33,.55) 46px 48px,transparent 48px 96px),
+    linear-gradient(180deg,var(--wine2),var(--wine) 45%,#240608);
+  opacity:0;visibility:hidden;transition:opacity .65s ease,visibility .65s}
+#reveal[hidden]{display:none}
+#reveal.show{opacity:1;visibility:visible}
+#reveal.leave{opacity:0;visibility:hidden}
+/* the letter itself, rebuilt in the page: same paper, same serif, same wax seal */
+.letter-stage{position:relative;width:min(96vw,545px);margin:auto;padding-top:42px;
+  perspective:1100px;overflow:hidden}
+#reveal.ready .letter-stage{overflow:visible}
+.letter-paper{position:relative;z-index:1;width:calc(100% - 18px);margin:0 auto;border-radius:3px;
+  direction:ltr;text-align:left;color:#6d1f28;
+  font-family:"EB Garamond",Georgia,"Times New Roman",serif;
+  padding:58px clamp(26px,7vw,46px) clamp(34px,6vw,48px);
+  background:
+    radial-gradient(ellipse at 18% 6%,rgba(255,255,255,.75),transparent 55%),
+    radial-gradient(ellipse at 85% 92%,rgba(190,155,115,.28),transparent 55%),
+    linear-gradient(168deg,#fbf5e8,#f6ecd9 55%,#eee0c8);
+  box-shadow:0 30px 55px rgba(0,0,0,.6),inset 0 0 0 1px rgba(122,74,68,.14),inset 0 0 46px rgba(190,155,115,.22)}
+.letter-paper:before{content:"";position:absolute;inset:0;border-radius:3px;pointer-events:none;opacity:.55;
+  background:
+    radial-gradient(circle,rgba(122,74,68,.13) .7px,transparent 1.1px),
+    radial-gradient(circle,rgba(255,255,255,.8) .7px,transparent 1.1px);
+  background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+.letter-paper:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .45s ease;
+  background:
+    linear-gradient(35deg,rgba(58,13,18,.34) 0 18%,transparent 32% 55%,rgba(255,255,255,.5) 68%,rgba(58,13,18,.3) 88%),
+    linear-gradient(-55deg,transparent 0 30%,rgba(58,13,18,.28) 46%,rgba(255,255,255,.45) 58%,transparent 75%),
+    linear-gradient(115deg,rgba(255,255,255,.4),transparent 40% 70%,rgba(58,13,18,.32))}
+.letter-paper.crumpling:after{opacity:1}
+.letter-paper .wax{position:absolute;top:-40px;left:50%;transform:translateX(-50%);z-index:2;
+  width:82px;height:82px;border-radius:48% 52% 50% 50%/52% 47% 53% 48%;
+  display:flex;align-items:center;justify-content:center;color:#8a2f38;font-size:44px;line-height:1;
+  text-shadow:0 2px 3px rgba(255,205,190,.35),0 -2px 4px rgba(30,2,5,.75);
+  background:
+    radial-gradient(circle at 50% 50%,transparent 0 52%,rgba(30,2,5,.35) 54%,transparent 60%),
+    radial-gradient(circle at 36% 30%,#b45a5a,#8a2f38 38%,#5e1c21 68%,#3d0f14);
+  box-shadow:inset 0 4px 9px rgba(255,220,200,.4),inset 0 -9px 16px rgba(0,0,0,.55),0 10px 20px rgba(0,0,0,.45)}
+.letter-paper h2{font-family:inherit;font-weight:600;text-align:center;color:#6d1f28;
+  font-size:clamp(24px,6.2vw,32px);line-height:1.35;margin:0 0 20px}
+.letter-paper p{font-weight:500;font-size:clamp(20px,5.5vw,28px);line-height:1.52;margin:0}
+/* envelope the letter slides out of */
+.env-wrap{position:absolute;left:2.5%;right:2.5%;bottom:0;height:55%;z-index:3;pointer-events:none;
+  filter:drop-shadow(0 24px 34px rgba(0,0,0,.5))}
+.env-back{position:absolute;inset:0;border-radius:4px;
+  background:linear-gradient(180deg,#e7d6ba,#efe1cb 30%,var(--cream2));
+  box-shadow:inset 0 20px 26px -14px rgba(58,13,18,.65)}
+.env-flap{position:absolute;top:0;left:0;right:0;height:56%;z-index:3;transform-origin:50% 0;
+  clip-path:polygon(0 0,100% 0,50% 100%);
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.65),transparent 60%),
+    linear-gradient(180deg,#f8f0e0,var(--cream) 55%,#e9d8bc)}
+.env-front{position:absolute;left:0;right:0;bottom:0;height:88%;z-index:2;overflow:hidden;border-radius:0 0 4px 4px;
+  clip-path:polygon(0 0,50% 15%,100% 0,100% 100%,0 100%);
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.5),transparent 55%),
+    linear-gradient(180deg,#efe1cb,var(--cream) 32%,var(--cream2));
+  box-shadow:inset 0 14px 22px -12px rgba(58,13,18,.45)}
+.env-front:before,.env-front:after{content:"";position:absolute;top:0;bottom:0;width:54%}
+.env-front:before{left:0;clip-path:polygon(0 0,100% 55%,0 100%);
+  background:linear-gradient(100deg,rgba(94,28,33,.15),rgba(94,28,33,.03) 70%)}
+.env-front:after{right:0;clip-path:polygon(100% 0,0 55%,100% 100%);
+  background:linear-gradient(-100deg,rgba(94,28,33,.15),rgba(94,28,33,.03) 70%)}
+.env-front .env-fold{position:absolute;left:0;right:0;bottom:0;height:58%;z-index:1;
+  clip-path:polygon(0 100%,50% 0,100% 100%);
+  background:linear-gradient(180deg,rgba(94,28,33,.05),rgba(94,28,33,.14))}
+.env-front .env-to{position:absolute;left:0;right:0;bottom:9%;z-index:2;text-align:center;
+  font-size:clamp(30px,8vw,40px);color:var(--ink2);line-height:1.2}
+/* choreography: flap opens, letter rises out slowly, envelope drops away.
+   Nothing dismisses on a timer — she removes the letter herself. */
+#reveal.show .env-flap{animation:flapOpen 1.15s .5s cubic-bezier(.3,.8,.35,1) both}
+@keyframes flapOpen{
+  0%{transform:rotateX(0)}
+  62%{transform:rotateX(196deg)}
+  100%{transform:rotateX(178deg)}}
+#reveal.show .letter-paper{animation:letterOut 4s .3s cubic-bezier(.25,.8,.3,1) both}
+@keyframes letterOut{
+  0%,30%{transform:translateY(43%) scale(.94) rotate(.4deg)}
+  62%{transform:translateY(6%) scale(.97) rotate(-.5deg)}
+  82%{transform:translateY(-1.2%) scale(1.005) rotate(.2deg)}
+  100%{transform:translateY(0) scale(1) rotate(0)}}
+#reveal.show .env-wrap{animation:envAway .95s 3.35s ease-in both}
+@keyframes envAway{
+  0%{opacity:1;transform:none}
+  100%{opacity:0;visibility:hidden;transform:translateY(84px) rotate(1.6deg)}}
+#revealContinue{margin:20px auto 0;position:relative;z-index:4;opacity:0;visibility:hidden;
+  transform:translateY(14px);transition:opacity .6s ease,transform .6s ease,visibility .6s}
+#reveal.ready #revealContinue{opacity:1;visibility:visible;transform:none}
+#reveal.crumpling #revealContinue{opacity:0;visibility:hidden;transform:translateY(10px)}
+/* she taps, the paper crumples into a ball and flies off to the side */
+#reveal .letter-paper.crumpling{animation:crumple 1.3s cubic-bezier(.45,.05,.6,1) both;transform-origin:50% 45%}
+@keyframes crumple{
+  0%{transform:none;border-radius:3px;clip-path:inset(0);opacity:1}
+  16%{transform:scale(.93,.89) rotate(-2deg) skewX(3deg);border-radius:6% 9% 7% 10%;
+    clip-path:polygon(2% 4%,38% 0,72% 5%,98% 2%,100% 42%,96% 78%,99% 97%,60% 100%,25% 96%,1% 99%,0 55%)}
+  36%{transform:scale(.7,.64) rotate(6deg) skew(6deg,-4deg) translate(3vw,2vh);border-radius:20% 28% 24% 32%;
+    clip-path:polygon(8% 12%,34% 2%,63% 9%,90% 4%,99% 34%,93% 66%,97% 90%,66% 99%,34% 93%,7% 98%,1% 62%,4% 30%)}
+  56%{transform:scale(.44,.4) rotate(-15deg) translate(13vw,8vh);border-radius:38% 55% 44% 60%;
+    clip-path:polygon(16% 14%,42% 3%,70% 12%,90% 22%,96% 52%,86% 82%,62% 96%,32% 92%,10% 76%,3% 44%)}
+  76%{transform:scale(.2,.18) rotate(40deg) translate(30vw,20vh);border-radius:50%;opacity:1;
+    clip-path:polygon(22% 16%,52% 4%,82% 18%,94% 50%,78% 84%,44% 95%,14% 78%,5% 42%)}
+  100%{transform:scale(.04) rotate(130deg) translate(46vw,36vh);border-radius:50%;opacity:0}}
+/* hero */
+.hero{text-align:center;padding:58px 0 4px}
+.hero .script{font-size:clamp(38px,10vw,54px);color:#e8cf9f;line-height:1.3}
+.hero .to{color:var(--muted);font-weight:600;font-size:16px;margin-top:6px}
+.hero h1{font-size:clamp(58px,17vw,88px);line-height:1.35;color:var(--cream);text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hero .seal{margin:18px auto 0}
+.quote-card{margin:30px auto 0;max-width:540px;padding:30px 26px 26px;text-align:center}
+.quote-card .occasion{font-family:"Amiri",serif;font-size:clamp(22px,6vw,28px);font-weight:700;color:var(--ink)}
+.quote-card .nick{color:var(--ink2);font-weight:700;font-size:clamp(15.5px,4.4vw,17.5px);margin-top:8px}
+.quote-card .sub{color:#6b3a3a;max-width:470px;margin:10px auto 0;font-size:15.5px}
+.phrase{min-height:38px;color:#e8cf9f;font-family:"Amiri",serif;font-size:21px;margin-top:26px;transition:opacity .5s ease;text-align:center}
+.phrase.fade{opacity:0}
+.dates-title{font-family:"Amiri",serif;font-weight:700;font-size:21px;color:#e8cf9f;margin-top:30px}
+.dates{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.dates span{border:1px solid var(--line2);background:rgba(55,14,18,.7);border-radius:999px;padding:6px 16px;color:var(--muted);font-size:14.5px}
+.dates b{color:var(--cream);font-weight:600}
+.remember-card{max-width:420px;margin:18px auto 0;padding:20px 22px 16px;border-radius:16px;transform:rotate(-1deg)}
+.remember-card .rq{font-family:"Amiri",serif;font-weight:700;font-size:clamp(23px,6vw,28px);color:var(--ink2);line-height:1.6}
+.remember-card .rs{color:#7a4a44;font-size:15px;margin-top:2px}
+
+/* sections */
+section{margin-top:72px}
+.sec-head{text-align:center;margin-bottom:24px}
+.sec-head .script{font-size:32px;color:#e8cf9f;line-height:1.3}
+.sec-head h2{font-size:clamp(28px,7.4vw,36px);color:var(--cream)}
+.sec-head p{color:var(--muted);max-width:500px;margin:4px auto 0;font-size:15.5px}
+.sub-h{text-align:center;font-size:22px;color:var(--cream);margin:40px 0 14px}
+
+/* song player */
+.song-card{background:linear-gradient(165deg,#57181e,var(--stripe) 60%,#3a0f14);border:1px solid var(--line2);
+  border-radius:22px;padding:24px 20px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.cover{width:min(520px,100%);aspect-ratio:16/9;margin:0 auto;border-radius:14px;overflow:hidden;position:relative;
+  border:3px solid var(--cream);box-shadow:0 14px 30px rgba(0,0,0,.45);background:#1d0507}
+.cover iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.cover .cover-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:radial-gradient(circle at 50% 38%,#6d2229,var(--wine3) 55%,#2d080a)}
+.cover .cover-fallback .script{font-size:38px;color:var(--cream)}
+.song-card h3{font-size:27px;color:var(--cream);margin-top:16px}
+.song-card .artist{color:var(--muted);font-size:15.5px}
+.progress{height:6px;border-radius:99px;background:rgba(244,234,219,.22);margin:20px auto 6px;max-width:420px;overflow:hidden;direction:ltr}
+.progress i{display:block;height:100%;width:0;background:var(--cream);border-radius:99px;transition:width .5s linear}
+.times{display:flex;justify-content:space-between;max-width:420px;margin:0 auto;color:var(--faint);font-size:13px;direction:ltr;font-variant-numeric:tabular-nums}
+.play-btn{width:66px;height:66px;border-radius:50%;border:0;margin-top:14px;font-size:24px;color:var(--ink);
+  background:linear-gradient(150deg,#fbf4e6,var(--cream2));box-shadow:0 12px 26px rgba(0,0,0,.45)}
+.play-btn:active{transform:scale(.95)}
+.song-note{color:var(--muted);font-size:14.5px;margin-top:12px}
+.song-note a{color:#e8cf9f}
+#musicToggle{position:fixed;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-start:16px;z-index:40;
+  display:none;align-items:center;gap:8px;border:0;background:linear-gradient(150deg,#fbf4e6,var(--cream2));color:var(--ink);
+  border-radius:999px;padding:10px 18px;font-size:15px;font-weight:700;box-shadow:0 12px 28px rgba(0,0,0,.5)}
+#musicToggle.show{display:flex}
+
+/* counter */
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.unit{padding:18px 2px 12px;text-align:center;border:1px solid var(--line);border-radius:14px;background:rgba(55,14,18,.45)}
+.unit .num{font-size:clamp(26px,7.6vw,38px);font-weight:700;color:var(--cream);line-height:1.3;font-variant-numeric:tabular-nums}
+.unit .lbl{color:var(--muted);font-size:13.5px}
+.since{text-align:center;color:var(--muted);margin-top:18px;font-size:15.5px}
+.since b{color:var(--cream)}
+
+/* cake */
+.cake-card{border:1px solid var(--line2);background:rgba(55,14,18,.55);border-radius:22px;padding:30px 18px 28px;text-align:center}
+.countdown{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+.cd{min-width:70px;padding:9px 12px;border-radius:14px;background:rgba(36,6,8,.6);border:1px solid var(--line2)}
+.cd .n{font-size:27px;font-weight:700;color:var(--cream);line-height:1.3;font-variant-numeric:tabular-nums}
+.cd .l{color:var(--muted);font-size:12.5px}
+.cake-note{color:var(--muted);margin:18px auto 0;max-width:440px;font-size:15.5px}
+.cake{position:relative;width:min(280px,78vw);margin:34px auto 2px}
+.candles{display:flex;justify-content:center;gap:28px;position:relative;z-index:2;margin-bottom:-3px}
+.candle{background:none;border:0;padding:4px 3px;display:flex;flex-direction:column;align-items:center;min-height:64px}
+.flame{width:14px;height:24px;border-radius:50% 50% 50% 50%/64% 64% 36% 36%;transform-origin:50% 100%;
+  background:radial-gradient(circle at 50% 80%,#fff6e0 0 22%,#e8cf9f 50%,#b03040 82%,transparent 86%);
+  filter:drop-shadow(0 0 10px rgba(232,207,159,.85));animation:flick .55s ease-in-out infinite alternate;transition:opacity .25s,transform .25s}
+@keyframes flick{from{transform:scale(1) rotate(-3deg)}to{transform:scale(1.1,1.18) rotate(3deg)}}
+.candle.out .flame{opacity:0;transform:scale(.2);animation:none}
+.candle{position:relative;overflow:visible}
+.smoke-wrap{position:absolute;left:50%;bottom:48px;width:96px;height:112px;transform:translateX(-50%);
+  pointer-events:none;z-index:6}
+.smoke-puff{position:absolute;bottom:0;left:50%;border-radius:50%;opacity:0;
+  background:radial-gradient(circle,rgba(244,234,219,.9) 0,rgba(232,207,159,.45) 45%,rgba(244,234,219,0) 72%);
+  animation:smokeRise 1.7s ease-out forwards}
+@keyframes smokeRise{
+  0%{transform:translate(-50%,0) scale(.45);opacity:0}
+  14%{opacity:.85}
+  38%{transform:translate(calc(-50% + var(--curl,10px)),-34px) scale(1);opacity:.7}
+  68%{transform:translate(calc(-50% - var(--curl,10px)),-64px) scale(1.55);opacity:.42}
+  100%{transform:translate(-50%,-88px) scale(2.1);opacity:0}}
+.smoke-heart{position:absolute;top:0;left:50%;width:88px;height:80px;transform:translateX(-50%);
+  filter:drop-shadow(0 0 7px rgba(244,234,219,.55));animation:smokeHeart 2.8s ease forwards}
+.smoke-heart path{fill:rgba(244,234,219,.07);stroke:rgba(244,234,219,.95);stroke-width:5;
+  stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:330;stroke-dashoffset:330;
+  animation:heartDraw 2.8s ease forwards}
+.smoke-heart path.wisp{stroke:rgba(217,138,148,.55);stroke-width:9;animation-delay:.12s}
+@keyframes heartDraw{
+  0%{stroke-dashoffset:330;opacity:0}
+  18%{opacity:.9}
+  52%{stroke-dashoffset:0;opacity:1}
+  80%{stroke-dashoffset:0;opacity:.95}
+  100%{stroke-dashoffset:0;opacity:0}}
+@keyframes smokeHeart{
+  0%{transform:translateX(-50%) translateY(16px) scale(.55);opacity:0}
+  30%{opacity:1}
+  55%{transform:translateX(-50%) translateY(0) scale(1);opacity:1}
+  80%{transform:translateX(-50%) translateY(-5px) scale(1.04);opacity:.95}
+  100%{transform:translateX(-50%) translateY(-13px) scale(1.1);opacity:0}}
+.wick{width:3px;height:8px;background:#3a0d12;border-radius:2px}
+.stick{width:11px;height:40px;border-radius:5px;background:repeating-linear-gradient(45deg,var(--cream) 0 6px,var(--wine3) 6px 12px)}
+.tier{margin:0 auto;border-radius:13px;position:relative}
+.tier:before{content:"";position:absolute;top:0;left:0;right:0;height:18px;border-radius:13px 13px 0 0;
+  background:radial-gradient(circle at 12px -4px,var(--cream) 12px,transparent 13px);background-size:32px 18px;background-repeat:repeat-x}
+.tier1{width:70%;height:56px;background:linear-gradient(180deg,#7a2b32,#57181e)}
+.tier2{width:90%;height:66px;background:linear-gradient(180deg,#5e1c21,#471418);margin-top:6px}
+.tier3{width:100%;height:76px;background:linear-gradient(180deg,#471418,#330c10);margin-top:6px}
+.plate{width:112%;height:15px;margin:8px auto 0;border-radius:50%;background:linear-gradient(180deg,var(--cream),var(--cream2))}
+#wishMsg{display:none;margin-top:20px;font-family:"Amiri",serif;font-size:clamp(20px,5.6vw,25px);color:#e8cf9f}
+#wishMsg.show{display:block}
+
+/* photos: interactive card stack */
+.stack{position:relative;width:min(72%,340px);aspect-ratio:3/4;margin:30px auto 0;cursor:pointer;
+  touch-action:pan-y;-webkit-tap-highlight-color:transparent;outline:none}
+.stack:focus-visible{outline:2px dashed #e8cf9f;outline-offset:10px;border-radius:18px}
+.stack-card{position:absolute;inset:0;margin:0;border-radius:18px;overflow:hidden;
+  border:2px solid rgba(244,234,219,.85);
+  background:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.5),transparent 55%),
+    linear-gradient(165deg,#f8f0e0,var(--cream) 55%,var(--cream2));
+  box-shadow:0 22px 44px rgba(0,0,0,.5);
+  transition:transform .45s cubic-bezier(.22,.9,.3,1),opacity .45s ease;will-change:transform}
+.stack-card .slot{position:absolute;inset:0;border:0;min-height:0;padding:20px 18px 64px;background:transparent}
+.stack-card .slot:after{content:"";position:absolute;inset:12px;border:1.5px dashed rgba(94,28,33,.45);border-radius:12px;pointer-events:none}
+.stack-card img,.stack-card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stack-card .seal{position:absolute;top:10px;inset-inline-end:10px;z-index:2}
+.stack-card figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;text-align:center;
+  padding:36px 16px 13px;color:var(--cream);font-family:"Amiri",serif;font-weight:700;font-size:18px;
+  background:linear-gradient(transparent,rgba(36,6,8,.85))}
+.stack-count{text-align:center;color:#e8cf9f;font-weight:700;margin-top:26px;font-variant-numeric:tabular-nums;letter-spacing:1px;direction:ltr}
+.stack-hint{text-align:center;color:var(--faint);font-size:14px;margin-top:2px}
+.seal-divider{display:flex;align-items:center;gap:14px;max-width:420px;margin:36px auto 24px}
+.seal-divider:before,.seal-divider:after{content:"";flex:1;height:1px;background:var(--line)}
+.seal-divider .seal{flex:0 0 auto}
+.frame{margin:0;padding:12px 12px 8px;position:relative}
+.frame.big{transform:rotate(-.6deg)}
+.frame .seal{position:absolute;top:-14px;inset-inline-end:-8px;z-index:2}
+.slot{border:1.5px dashed rgba(94,28,33,.5);min-height:142px;padding:16px 10px;text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:#e9dcc4}
+.frame.big .slot{min-height:196px}
+.slot .g{font-size:24px;color:var(--heart);line-height:1.4}
+.slot .s1{font-family:"Amiri",serif;font-weight:700;font-size:18.5px;color:var(--ink)}
+.slot .s2{font-size:13px;color:#7a4a44}
+.frame figcaption{text-align:center;color:var(--ink2);font-family:"Amiri",serif;font-weight:700;font-size:16.5px;padding:9px 2px 4px}
+
+/* letter */
+.letter{padding:clamp(30px,7vw,46px) clamp(22px,6vw,40px)}
+.letter h3{color:var(--ink2);font-size:clamp(21px,5.6vw,26px);margin:32px 0 8px}
+.letter h3:first-child{margin-top:0}
+.letter p{font-size:16.5px;color:#4a1a1e;margin-bottom:14px}
+.letter .hl{color:var(--ink2);font-weight:700}
+.letter .sign{margin-top:26px;text-align:left;font-family:"Amiri",serif;font-size:21px;color:var(--ink2)}
+.letter .sep{text-align:center;color:var(--heart);letter-spacing:8px;margin:22px 0 0;font-size:13px}
+.letter .seal{margin:26px auto 0}
+
+/* reasons */
+.reasons{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.reason{perspective:800px;padding:0;background:none;border:0;min-height:168px;text-align:center}
+.reason-inner{display:block;position:relative;width:100%;height:100%;min-height:168px;transition:transform .6s ease;transform-style:preserve-3d}
+.reason.open .reason-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:16px 14px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.face.front{background:linear-gradient(165deg,#f8f0e0,var(--cream) 60%,var(--cream2));color:var(--ink);box-shadow:0 12px 26px rgba(0,0,0,.4)}
+.face.back{transform:rotateY(180deg);background:linear-gradient(160deg,#57181e,#3a0f14);border:1px solid var(--line2);color:var(--cream)}
+.face .g{font-size:23px;color:var(--heart);line-height:1.4}
+.face.back .g{color:#e8cf9f}
+.face .rt{font-family:"Amiri",serif;font-weight:700;font-size:19.5px;color:var(--ink2)}
+.face .hint{color:#a97e6d;font-size:13px}
+.face .rb{color:var(--cream);font-size:15px;line-height:1.85}
+
+/* 100 reasons */
+.hundred{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.hundred li{display:flex;gap:12px;align-items:flex-start;border-radius:14px;padding:15px 16px;
+  font-size:15.5px;line-height:1.85;color:#4a1a1e;
+  background:linear-gradient(165deg,#f8f0e0,var(--cream) 60%,var(--cream2));
+  box-shadow:0 10px 22px rgba(0,0,0,.35);animation:reasonIn .5s ease backwards}
+@keyframes reasonIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hundred .n{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:14.5px;color:var(--cream);margin-top:2px;font-variant-numeric:tabular-nums;
+  background:radial-gradient(circle at 34% 28%,#a85454,var(--rose) 40%,var(--wine3) 75%,#3d0f14);
+  box-shadow:inset 0 2px 5px rgba(255,220,200,.4),0 4px 10px rgba(0,0,0,.35)}
+.hundred-count{text-align:center;color:var(--muted);margin-top:20px;font-size:15.5px}
+.hundred-count b{color:var(--cream)}
+.hundred-bar{height:8px;border-radius:99px;background:rgba(244,234,219,.2);max-width:420px;margin:10px auto 0;overflow:hidden}
+.hundred-bar i{display:block;height:100%;width:0;border-radius:99px;transition:width .6s ease;
+  background:linear-gradient(90deg,var(--wine3),var(--heart),#d98a94)}
+#hundredFinal{display:none;text-align:center;font-family:"Amiri",serif;font-size:23px;color:#e8cf9f;margin-top:22px;line-height:1.8}
+#hundredFinal.show{display:block}
+@media (max-width:560px){.hundred{grid-template-columns:1fr}}
+
+/* scratch */
+.scratch-wrap{position:relative;border-radius:16px;overflow:hidden;min-height:188px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px 20px}
+.scratch-wrap .secret{font-family:"Amiri",serif;font-size:clamp(22px,6vw,28px);font-weight:700;color:var(--ink2);line-height:1.8}
+.scratch-wrap .secret small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:15px;color:#7a4a44;font-weight:400;margin-top:6px}
+#scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
+.center{text-align:center;margin-top:13px}
+
+/* open-when */
+.letters{display:grid;gap:11px}
+.letter-btn{width:100%;text-align:right;border:0;border-radius:12px;padding:15px 18px;font-size:17px;font-weight:700;color:var(--ink);
+  background:linear-gradient(165deg,#f8f0e0,var(--cream) 60%,var(--cream2));box-shadow:0 10px 22px rgba(0,0,0,.35);
+  display:flex;align-items:center;gap:12px}
+.letter-btn .env{color:var(--heart);font-size:19px}
+.letter-btn .arr{margin-inline-start:auto;color:#a97e6d;transition:transform .35s}
+.letter-btn.open .arr{transform:rotate(180deg)}
+.panel{display:none;border-radius:12px;padding:20px;font-size:16px;color:#4a1a1e;
+  background:linear-gradient(165deg,#f8f0e0,var(--cream) 60%,var(--cream2))}
+.panel.show{display:block}
+.panel b{color:var(--ink2);font-weight:700}
+
+/* meter */
+.meter-card{border:1px solid var(--line2);background:rgba(55,14,18,.55);border-radius:22px;padding:28px 20px;text-align:center}
+.meter-card p{color:var(--muted);font-size:15.5px}
+.meter-track{height:28px;border-radius:999px;background:rgba(36,6,8,.65);border:1px solid var(--line2);overflow:hidden;margin:18px 0 8px}
+.meter-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--wine3),var(--heart),#d98a94);transition:width 1.7s ease}
+.meter-pct{font-family:"Amiri",serif;font-size:38px;font-weight:700;color:var(--cream);font-variant-numeric:tabular-nums;line-height:1.4}
+.meter-note{color:#e8a7ae;min-height:32px;font-weight:600}
+
+
+/* finale */
+.finale{text-align:center;padding:42px 26px 36px}
+.finale .script{font-size:40px;color:var(--ink2);line-height:1.3}
+.finale h2{font-size:clamp(27px,7.2vw,35px);color:var(--ink)}
+.finale p{color:#6b3a3a;max-width:470px;margin:8px auto 0}
+.finale .seal{margin:0 auto 16px}
+#finalMsg{display:none;margin-top:26px}
+#finalMsg.show{display:block}
+#finalMsg .love{font-family:"Amiri",serif;font-size:clamp(36px,10vw,52px);font-weight:700;line-height:1.6;color:var(--ink2)}
+/* moon trip */
+.moon-card{position:relative;border:1px solid var(--line2);border-radius:22px;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 8%,rgba(244,234,219,.9) 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 84% 16%,rgba(232,207,159,.9) 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 38% 30%,rgba(244,234,219,.7) 0 1.2px,transparent 2.2px),
+    radial-gradient(circle at 70% 44%,rgba(244,234,219,.8) 0 1.4px,transparent 2.4px),
+    radial-gradient(circle at 18% 58%,rgba(232,207,159,.8) 0 1.3px,transparent 2.3px),
+    radial-gradient(circle at 90% 70%,rgba(244,234,219,.7) 0 1.2px,transparent 2.2px),
+    radial-gradient(circle at 48% 82%,rgba(244,234,219,.85) 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 8% 92%,rgba(232,207,159,.8) 0 1.3px,transparent 2.3px),
+    radial-gradient(ellipse at 50% 100%,rgba(176,48,64,.35),transparent 55%),
+    linear-gradient(180deg,#1d0507,#2d080a 45%,#370e12);
+  box-shadow:0 18px 40px rgba(0,0,0,.45);padding:26px 16px 30px}
+.moon-status{text-align:center;color:#e8cf9f;font-family:"Amiri",serif;font-size:clamp(19px,5.4vw,23px);
+  font-weight:700;min-height:38px;line-height:1.7;position:relative;z-index:3}
+.moon-progress{text-align:center;color:var(--faint);font-size:14px;position:relative;z-index:3}
+.trip-path{position:relative;height:1140px;margin-top:8px}
+.trip-line{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.planet-btn{position:absolute;z-index:2;width:116px;min-height:0;padding:0;border:0;background:none;
+  transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px;
+  -webkit-tap-highlight-color:transparent}
+.planet-btn .p-name{color:var(--faint);font-size:15px;font-weight:700;line-height:1.5;transition:color .4s}
+.planet{position:relative;border-radius:50%;flex:0 0 auto;opacity:.42;filter:saturate(.35) brightness(.75);
+  box-shadow:inset -10px -8px 18px rgba(0,0,0,.55),inset 6px 6px 12px rgba(255,255,255,.28),0 10px 22px rgba(0,0,0,.5);
+  transition:opacity .45s ease,filter .45s ease,transform .45s ease}
+.planet-btn.next .planet{opacity:.92;filter:saturate(.85) brightness(1);animation:planetPulse 1.6s ease-in-out infinite}
+.planet-btn.next .p-name{color:#e8cf9f}
+.planet-btn.visited .planet{opacity:1;filter:none}
+.planet-btn.visited .p-name{color:var(--cream)}
+.planet-btn.visited .planet:after{content:"♥";position:absolute;top:-9px;inset-inline-end:-9px;width:26px;height:26px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--cream);
+  background:radial-gradient(circle at 34% 28%,#a85454,var(--rose) 45%,var(--wine3));
+  box-shadow:0 4px 10px rgba(0,0,0,.45)}
+@keyframes planetPulse{
+  0%,100%{transform:scale(1);box-shadow:inset -10px -8px 18px rgba(0,0,0,.55),inset 6px 6px 12px rgba(255,255,255,.28),0 0 0 0 rgba(232,207,159,.55),0 10px 22px rgba(0,0,0,.5)}
+  50%{transform:scale(1.09);box-shadow:inset -10px -8px 18px rgba(0,0,0,.55),inset 6px 6px 12px rgba(255,255,255,.28),0 0 0 13px rgba(232,207,159,0),0 10px 22px rgba(0,0,0,.5)}}
+.planet-btn.wrong{animation:shake .45s ease}
+.p-mercury{left:70%;top:16px}.p-mercury .planet{width:46px;height:46px;
+  background:radial-gradient(circle at 34% 30%,#cfc4b8,#9a8b7d 55%,#5f5248)}
+.p-venus{left:26%;top:128px}.p-venus .planet{width:60px;height:60px;
+  background:radial-gradient(circle at 34% 30%,#f6e3bb,#dfae72 55%,#9a6a3c)}
+.p-earth{left:66%;top:246px}.p-earth .planet{width:64px;height:64px;
+  background:radial-gradient(circle at 30% 28%,#bfe3d8 0 12%,transparent 13%),
+    radial-gradient(circle at 62% 58%,#7fb069 0 18%,transparent 19%),
+    radial-gradient(circle at 34% 30%,#9fd3e8,#3f7fbf 55%,#1d4e7a)}
+.p-mars{left:30%;top:364px}.p-mars .planet{width:54px;height:54px;
+  background:radial-gradient(circle at 34% 30%,#f0b28a,#c96f4a 55%,#7a3b26)}
+.p-jupiter{left:68%;top:476px}.p-jupiter .planet{width:84px;height:84px;
+  background:repeating-linear-gradient(180deg,#e8d3ae 0 11px,#c49a6c 11px 20px,#f0e2c4 20px 29px,#b07a52 29px 38px)}
+.p-saturn{left:28%;top:606px}.p-saturn .planet{width:68px;height:68px;
+  background:repeating-linear-gradient(180deg,#f0deb4 0 10px,#d9b87c 10px 19px,#e9d6a8 19px 28px)}
+.p-saturn .planet:before{content:"";position:absolute;left:50%;top:50%;width:122px;height:34px;
+  transform:translate(-50%,-50%) rotate(-14deg);border:7px solid rgba(232,207,159,.75);
+  border-top-color:rgba(232,207,159,.25);border-radius:50%}
+.p-uranus{left:64%;top:732px}.p-uranus .planet{width:62px;height:62px;
+  background:radial-gradient(circle at 34% 30%,#d8f2ee,#8fc9c4 55%,#4a7f85)}
+.p-neptune{left:32%;top:848px}.p-neptune .planet{width:62px;height:62px;
+  background:radial-gradient(circle at 34% 30%,#a9c6f5,#4a6fc4 55%,#243a7a)}
+.moon-btn{left:50%;top:962px;width:190px}
+.moon-btn .planet{width:132px;height:132px;opacity:.5;filter:saturate(.3) brightness(.8);
+  background:
+    radial-gradient(circle at 62% 34%,rgba(122,74,68,.28) 0 11px,transparent 12px),
+    radial-gradient(circle at 36% 58%,rgba(122,74,68,.24) 0 15px,transparent 16px),
+    radial-gradient(circle at 68% 70%,rgba(122,74,68,.2) 0 8px,transparent 9px),
+    radial-gradient(circle at 34% 28%,#fffaf0,#f4eadb 48%,#d8c3ac 78%,#a97e6d)}
+.moon-btn .p-name{font-family:"Amiri",serif;font-size:23px}
+.moon-btn.unlocked .planet{opacity:1;filter:none;animation:moonGlow 1.8s ease-in-out infinite}
+.moon-btn.unlocked .p-name{color:#e8cf9f}
+@keyframes moonGlow{
+  0%,100%{transform:scale(1);box-shadow:inset -14px -10px 24px rgba(122,74,68,.4),0 0 34px 6px rgba(244,234,219,.45),0 14px 30px rgba(0,0,0,.5)}
+  50%{transform:scale(1.05);box-shadow:inset -14px -10px 24px rgba(122,74,68,.4),0 0 58px 16px rgba(244,234,219,.65),0 14px 30px rgba(0,0,0,.5)}}
+.moon-photo{display:none;margin:30px auto 4px;max-width:540px;padding:14px 14px 10px;position:relative;z-index:3}
+.moon-photo.show{display:block;animation:moonPhotoIn 1s cubic-bezier(.2,.85,.25,1) backwards}
+@keyframes moonPhotoIn{from{opacity:0;transform:translateY(44px) scale(.82) rotate(-2deg)}to{opacity:1;transform:rotate(-.6deg)}}
+.moon-photo .seal{position:absolute;top:-16px;inset-inline-end:-8px;z-index:2}
+.moon-photo .slot{min-height:min(72vw,430px)}
+.moon-photo .slot .g{font-size:44px}
+.moon-photo .slot .s1{font-size:clamp(22px,6vw,29px)}
+.moon-photo .slot .s2{font-size:15.5px}
+.moon-photo img{display:block;width:100%;height:auto;border-radius:4px}
+.moon-photo figcaption{text-align:center;color:var(--ink2);font-family:"Amiri",serif;font-weight:700;
+  font-size:clamp(19px,5.4vw,24px);padding:12px 4px 6px;line-height:1.7}
+.moon-reset{display:none;margin:22px auto 0;position:relative;z-index:3}
+.moon-reset.show{display:block}
+footer{text-align:center;color:var(--faint);margin-top:64px;font-size:14px}
+#fw{position:fixed;inset:0;z-index:60;pointer-events:none}
+.rise{position:fixed;bottom:-36px;z-index:55;pointer-events:none;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-108vh);opacity:0}}
+@media (max-width:480px){
+  .slot{min-height:126px}.stack-card .slot{min-height:0}.candles{gap:19px}
+  .reason,.reason-inner{min-height:178px}.cd{min-width:62px}
+  .counter{gap:7px}.unit .num{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
+  .env-wrap{display:none}
+  #revealContinue{opacity:1;visibility:visible;transform:none}}
+</style>
+</head>
+<body class="locked">
+<canvas id="fw" aria-hidden="true"></canvas>
+
+<div id="gate" role="dialog" aria-label="جواب مقفول">
+  <div class="envelope paper" id="gateIn">
+    <div class="flap" aria-hidden="true"></div>
+    <div class="seal" aria-hidden="true">❀</div>
+    <p class="script">for you, my love</p>
+    <h1>جواب مخصوص ليكي</h1>
+    <p class="who">دودي <span class="heart">♥</span> جني</p>
+    <p>الجواب ده مقفول بختم شمع، ومفيش حد يقدر يفتحه غير صاحبته.<br>دوسي على الأرقام وافتحيه يا دنيتي.</p>
+    <div class="pin-dots" id="pinDots" role="status" aria-label="لسه مكتبتيش أرقام">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="keypad" id="keypad" role="group" aria-label="لوحة الأرقام">
+      <button class="key" type="button" data-k="1">1</button>
+      <button class="key" type="button" data-k="2">2</button>
+      <button class="key" type="button" data-k="3">3</button>
+      <button class="key" type="button" data-k="4">4</button>
+      <button class="key" type="button" data-k="5">5</button>
+      <button class="key" type="button" data-k="6">6</button>
+      <button class="key" type="button" data-k="7">7</button>
+      <button class="key" type="button" data-k="8">8</button>
+      <button class="key" type="button" data-k="9">9</button>
+      <button class="key fn" type="button" data-k="clear" aria-label="مسح الكل">مسح</button>
+      <button class="key" type="button" data-k="0">0</button>
+      <button class="key fn" type="button" data-k="back" aria-label="مسح آخر رقم">⌫</button>
+    </div>
+    <div><button class="wine-btn open-btn" id="openBtn" type="button">OPEN ♥ افتحي</button></div>
+    <p class="pass-hint" id="passHint">تلميح: تاريخ بدايتنا</p>
+  </div>
+</div>
+
+<div id="reveal" role="dialog" aria-label="Happy Birthday, my love" hidden>
+  <div class="letter-stage">
+    <article class="letter-paper" id="letterPaper">
+      <span class="wax" aria-hidden="true">❀</span>
+      <h2>Happy Birthday, my love!</h2>
+      <p>I'm so lucky to have you in my life. I hope this year brings you all the happiness and success you deserve. I wish to be by your side for every birthday to come, making more beautiful memories together. You mean more to me than words can ever express. I love you endlessly.</p>
+    </article>
+    <div class="env-wrap" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-flap"></div>
+      <div class="env-front"><span class="env-fold"></span><span class="env-to script">for Jana ♥</span></div>
+    </div>
+  </div>
+  <button class="cream-btn" id="revealContinue" type="button">خلصت قراءة… كمّلي يا روحي ♥</button>
+</div>
+
+<button id="musicToggle" type="button" aria-label="إيقاف أو تشغيل الأغنية"><span id="musicIco">♡</span> <span id="musicLbl">دوسي لتشغيل أنا بحبك</span></button>
+
+<main class="wrap">
+  <header class="hero">
+    <p class="stars" aria-hidden="true">✦ ✧ ✦</p>
+    <p class="script">happy birthday &amp; happy new year</p>
+    <p class="to">إلى القمر بتاعي</p>
+    <h1>جني</h1>
+    <div class="seal" aria-hidden="true">♥</div>
+    <div class="quote-card paper torn">
+      <p class="occasion">كل سنة وانتي طيبة يا روحي… وسنة جديدة وانتي معايا</p>
+      <p class="nick">بنوتي وأغلى ما ليا، حتة البشتاسيو بتاعتي</p>
+      <p class="sub">في ليلة واحدة اجتمع عيد ميلادك وبداية سنة جديدة، فعملتلك جواب على قدّك: أغنية بتقول اللي في قلبي، وكلام مني ليكي، وحاجات صغيرة مستخبية تستنى ضحكتك.</p>
+    </div>
+    <p class="phrase" id="phrase">كل سنة وانتي نور أيامي يا عمري ♥</p>
+    <p class="dates-title">تواريخ مش هننساها ♥</p>
+    <div class="dates">
+      <span>اتولد القمر <b>1 / 1 / 2008</b></span>
+      <span>أول مرة شوفتك فيها <b>22 / 8 / 2023</b></span>
+      <span>بدايتنا <b>3 / 8 / 2024</b></span>
+      <span>عيد ميلادك <b>1 / 1</b> مع كل سنة جديدة</span>
+    </div>
+    <div class="remember-card paper">
+      <p class="rq">فاكرة 23 / 10 / 2024؟ ♥</p>
+      <p class="rs">تاريخ محفور في قلبي… ومش هنساه أبدًا يا روحي.</p>
+    </div>
+  </header>
+
+  <section aria-label="أغنيتنا">
+    <div class="sec-head"><p class="script">our song</p><h2>أغنيتنا</h2></div>
+    <div class="song-card">
+      <div class="cover">
+        <div class="cover-fallback" id="coverFallback">
+          <div class="seal" aria-hidden="true">♥</div>
+          <p class="script">ana bahebak</p>
+        </div>
+        <iframe id="ytPlayer" src="https://www.youtube.com/embed/Qv1kMv3pVgc?enablejsapi=1&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="أنا بحبك - بهاء سلطان" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <h3>«أنا بحبك»</h3>
+      <p class="artist">بهاء سلطان</p>
+      <div class="progress" aria-hidden="true"><i id="progFill"></i></div>
+      <div class="times"><span id="timeNow">0:00</span><span id="timeTotal">0:00</span></div>
+      <button class="play-btn" id="songBtn" type="button" aria-label="إيقاف أو تشغيل الأغنية">▶</button>
+      <p class="song-note" id="songNote">أغنية واحدة بس… عشان كل كلمة فيها طالعة من قلبي ليكي يا كل ما ليا.</p>
+    </div>
+  </section>
+
+  <section aria-label="عدادنا مع بعض">
+    <div class="sec-head"><p class="script">since 3 . 8 . 2024</p><h2>بقالنا قد إيه مع بعض؟</h2>
+    <p>كل ثانية بتعدي وانتي في حياتي بتتحسب، وغلاوتك بتزيد معاها يا روح قلبي.</p></div>
+    <div class="counter">
+      <div class="unit"><div class="num" id="cDays">0</div><div class="lbl">يوم</div></div>
+      <div class="unit"><div class="num" id="cHours">0</div><div class="lbl">ساعة</div></div>
+      <div class="unit"><div class="num" id="cMins">0</div><div class="lbl">دقيقة</div></div>
+      <div class="unit"><div class="num" id="cSecs">0</div><div class="lbl">ثانية</div></div>
+    </div>
+    <p class="since">من <b>3 أغسطس 2024</b> لحد اللحظة دي… يعني <b id="ymText"></b> وانتي في حياتي، ولسه اللي جاي أحلى بإذن الله.</p>
+  </section>
+
+  <section aria-label="كيكة عيد الميلاد">
+    <div class="sec-head"><p class="script">make a wish</p><h2>شمعة على قد أمنيتك</h2>
+    <p id="cdTitle">بنعدّ الثواني لحد ما القمر يكمل سنة جديدة.</p></div>
+    <div class="cake-card">
+      <div class="countdown">
+        <div class="cd"><div class="n" id="cdDays">0</div><div class="l">يوم</div></div>
+        <div class="cd"><div class="n" id="cdHours">0</div><div class="l">ساعة</div></div>
+        <div class="cd"><div class="n" id="cdMins">0</div><div class="l">دقيقة</div></div>
+        <div class="cd"><div class="n" id="cdSecs">0</div><div class="l">ثانية</div></div>
+      </div>
+      <p class="cake-note">دي كيكتك يا ست البنات. دوسي على كل شمعة عشان تطفيها، واتمني أمنية في سرّك قبل آخر واحدة.</p>
+      <div class="cake" id="cake">
+        <div class="candles" id="candles"></div>
+        <div class="tier tier1"></div><div class="tier tier2"></div><div class="tier tier3"></div>
+        <div class="plate"></div>
+      </div>
+      <div class="btn-row">
+        <button class="cream-btn" id="blowBtn" type="button">انفخي الشمع كله</button>
+        <button class="ghost-btn" id="relightBtn" type="button">ولّعيهم تاني</button>
+      </div>
+      <p id="wishMsg">أمنيتك وصلت للسما يا قمر ✦ يا رب تتحقق كلها، وكل سنة وانتي طيبة يا عمري.</p>
+    </div>
+  </section>
+
+  <section aria-label="ذكرياتنا سوا">
+    <div class="sec-head"><p class="script">our memories</p><h2>ذكرياتنا سوا</h2>
+    <p>كل كارت فيهم مستني صورة من صورنا… قلّبي فيهم على مهلك يا روحي، لأن حكايتنا تستاهل مكان يليق بيها.</p></div>
+    <div class="stack" id="photoStack" role="button" tabindex="0" aria-label="كروت صورنا، دوسي أو اسحبي عشان تشوفي اللي بعده">
+      <figure class="stack-card"><span class="seal small" aria-hidden="true">♥</span><div class="slot"><span class="g">♥</span><span class="s1">مكان صورتنا الكبيرة</span><span class="s2">أجمل صورة لينا هتكون هنا</span></div><figcaption>أنا وانتي… وبس</figcaption></figure>
+      <figure class="stack-card"><div class="slot"><span class="g">✦</span><span class="s1">مكان صورة ضحكتنا</span><span class="s2">أجمل ضحكة في الدنيا</span></div><figcaption>ضحكتك تنوّر أيامي</figcaption></figure>
+      <figure class="stack-card"><span class="seal small" aria-hidden="true">♥</span><div class="slot"><span class="g">✦</span><span class="s1">مكان صورة القمر</span><span class="s2">لسه هتتملي بنورك</span></div><figcaption>نور الليالي</figcaption></figure>
+      <figure class="stack-card"><div class="slot"><span class="g">♥</span><span class="s1">مكان صورة البشتاسيو</span><span class="s2">أحلى حتة عندي</span></div><figcaption>أحلى حتة في الدنيا</figcaption></figure>
+      <figure class="stack-card"><span class="seal small" aria-hidden="true">♥</span><div class="slot"><span class="g">✦</span><span class="s1">مكان صورة عيد ميلادك</span><span class="s2">يوم ما اتولد القمر</span></div><figcaption>ليلة ميلادك يا وردتي</figcaption></figure>
+      <figure class="stack-card"><div class="slot"><span class="g">♥</span><span class="s1">مكان صورة السنة الجديدة</span><span class="s2">بداية جديدة مع بعض</span></div><figcaption>سنة جديدة… وانتي معايا</figcaption></figure>
+    </div>
+    <p class="stack-count"><span id="stackNow">1</span> / 6</p>
+    <p class="stack-hint">دوسي أو اسحبي ✦ tap or swipe</p>
+    <div class="seal-divider" aria-hidden="true"><span class="seal small">♥</span></div>
+    <figure class="frame big paper"><span class="seal small" aria-hidden="true">♥</span><div class="slot"><span class="g">∞</span><span class="s1">ومكان لسه فاضي للي جاي</span><span class="s2">حكايتنا لسه بتتكتب، وكل اللي جاي أحلى بإذن الله</span></div><figcaption>من 3 / 8 / 2024… وللأبد</figcaption></figure>
+  </section>
+
+  <section aria-label="رسالتي ليكي">
+    <div class="sec-head"><p class="script">a letter for you</p><h2>رسالتي ليكي يا راحة قلبي</h2>
+    <p>اقريها على مهلك… كل كلمة فيها طالعة مني ليكي انتي وبس.</p></div>
+    <article class="letter paper torn">
+      <h3>كل سنة وانتي طيبة يا نجمة أيامي ♥</h3>
+      <p>عارفة يا روحي؟ فيه ناس عيد ميلادهم يوم عادي بيعدي وخلاص، وفيه ناس عيد ميلادهم بييجي مع بداية سنة جديدة، كأن الدنيا نفسها بتقول إن وجودهم بداية لكل حاجة حلوة. انتي من النوع التاني يا <span class="hl">أجمل صدفة في عمري</span>. النهاردة مش بس بنحتفل بيوم ما اتولدتي، إحنا بنحتفل بسنة جديدة هتبدأ وانتي فيها جنبي، ودي عندي أكبر هدية ممكن السنة تبدأ بيها 🤍</p>
+      <p>في <span class="hl">1 / 1 / 2008</span> اتولدتي انتي، ومن يومها والدنيا بقى فيها نور زيادة، حتى لو أنا معرفتش ده غير بعد سنين. ربنا يطوّل في عمرك يا حبيبتي، ويحققلك كل اللي قلبك بيتمناه، ويجعل سنتك دي أهدى وأجمل وأسعد سنة عدت عليكي، من أول يوم فيها لآخر يوم 🤲✨</p>
+
+      <h3>من يوم 3 / 8 / 2024 💞</h3>
+      <p>لو سألتيني إيه أهم تاريخ في حياتي، هقولك من غير تفكير: <span class="hl">3 / 8 / 2024</span>. اليوم ده مش مجرد تاريخ بدأنا فيه، ده اليوم اللي الأيام بعده بقت مختلفة. قبله كنت بعيش أيامي وخلاص، بعده بقيت بحس إن كل يوم ليه معنى، وإن فيه حد مستنيني في آخر اليوم بكلمة حلوة أو ضحكة بتنسيني تعب اليوم كله.</p>
+      <p>من يومها وأنا بقيت أشاركك كل حاجة: فرحتي الصغيرة قبل الكبيرة، وهمّي قبل ما يكبر، وحتى الحاجات التافهة اللي ملهاش لازمة بقيت بحب أقولها لك انتي بالذات — ده حتى أول مرة اتقابلنا كانت على السطح، يوم عادي خالص وكل اللي فاكره منه الضحك والهزار 😂 — وجودك علّمني إن الحب مش كلام كبير بيتقال وخلاص، الحب إنك تلاقي حد ترتاح له، وتطمن وانت بتتكلم معاه، وتحس إنك على طبيعتك من غير ما تمثّل ولا تخبي 🌸</p>
+      <p>وعايز أقولك حاجة من قلبي يا عمري: <span class="hl">لما ببص في عينك بحس إني في دنيا تانية</span>… دنيا هادية وجميلة ومفيهاش غيري وغيرك، وكل مرة عيني تيجي في عينك بحس نفس الإحساس كأنه أول مرة.</p>
+
+      <div class="sep" aria-hidden="true">♥ ✦ ♥</div>
+
+      <h3>انتي إيه عندي؟ 💚</h3>
+      <p>انتي <span class="hl">بنوتي</span> اللي بحب أدلّعها وأخاف عليها وأفرح لفرحها كأنها فرحتي أنا بالظبط. وانتي <span class="hl">القمر بتاعي</span> اللي مهما الدنيا ضلمت حواليا، وجودك بيطمني وبيفكرني إن لسه فيه نور وحاجات حلوة تستاهل أكمل عشانها. وانتي <span class="hl">حتة البشتاسيو بتاعتي</span> 💚 الحتة الصغيرة الغالية اللي مفيش منها اتنين في الدنيا كلها، واللي كل ما أشوفها قلبي يبتسم لوحده من غير ما يستأذن.</p>
+      <p>بحب ضحكتك اللي بتفتح نفسي على الدنيا، وبحب صوتك وهو بيهدّيني، وبحب حنيتك ودلعك وكلامك اللي بييجي في وقته دايمًا. وبحبك حتى وانتي زعلانة زعل صغير كده، عشان بيخليني أجري عليكي وأصالحك وأرضيكي. أنا بحبك في كل حالاتك يا كل ما ليا، وكل يوم بيعدي بحس إن حبي ليكي بيكبر عن اليوم اللي قبله، ودي حاجة مش محتاج أثبتها لحد… كفاية إني أول ما بصحى بفكر فيكي، وآخر حاجة بتيجي في بالي قبل ما أنام هي انتي 🥹</p>
+
+      <h3>الكلام اللي كان لازم أقولهولك 💭</h3>
+      <p>فيه حاجة عايز أقولها لك بصراحة يا سندي، ومش عايزك تزعلي منها ولا تحمّلي نفسك أي ذنب، أنا بقولها عشان انتي أقرب حد ليا ومفيش حاجة جوايا المفروض تستخبى عنك. كان نفسي أوي النهاردة أكون جنبك بنفسي، أشوف ضحكتك وهي بتكبر قدام عيني، وأجيبلك <span class="hl">أحلى هدية تليق بيكي</span>، هدية على قد غلاوتك عندي، وأخلي يومك ده يوم ما يتنسيش أبدًا 🎁</p>
+      <p>بس غصب عني يا غاليتي… أنا الفترة دي مضغوط ضغط كبير بسبب الفلوس، ضغط مخليني أوقات مش عارف أرتّب الدنيا زي ما أنا عايز، ولا أعمل اللي نفسي أعمله ليكي. واللي بيوجعني بجد مش الهدية نفسها، اللي بيوجعني إنك تستاهلي كل حاجة حلوة في الدنيا، وأنا نفسي أكون دايمًا قادر أفرّحك وأديكي اللي يليق بيكي من غير ما أي ظرف يقف بيني وبين فرحتك 💔🤍</p>
+      <p>بس اسمعيني كويس يا حبيبة قلبي، واحفظي الكلام ده عندك: الضغط ده مش هيكسرني، ومش هيقلل من حبي ليكي ولا من محاولتي عشانك لحظة واحدة. أنا بعافر وبحاول وبشتغل على نفسي، وكل تعب بتعبه دلوقتي آخره هدفه واحد: إني أبني حياة تليق بينا، وأعوّضك عن كل مرة كان نفسي أعملك فيها حاجة والظروف منعتني. وعد مني إن اللي جاي أحلى بإذن الله، وإنك هتشوفي مني دايمًا الراجل اللي بيحاول عشانك ومبيستسلمش مهما الدنيا ضاقت عليه 💪</p>
+      <p>ويمكن الهدية دي بسيطة في شكلها، بس والله يا حبيبتي كل تفصيلة فيها معمولة وأنا بفكر فيكي: الجواب عشان كلامي يوصلك، والختم عشان محدش يفتحه غيرك، والأغنية عشان تقولك اللي ساعات بعجز أقوله. قيمتك عندي عمرها ما كانت بهدية ولا بفلوس، قيمتك عندي إنك انتي… وبس، وده عندي أغلى من أي حاجة في الدنيا كلها ♥</p>
+
+      <div class="sep" aria-hidden="true">♥ ✦ ♥</div>
+
+      <h3>وعدي ليكي في السنة الجديدة 🎆</h3>
+      <p>في أول يوم من السنة الجديدة، أنا بوعدك إني هفضل جنبك في الحلوة والمرة: أسمعك لما تحتاجي تتكلمي، وأطمنك لما تخافي، وأفرح لفرحك وأزعل لزعلك، وأفضل أحاول كل يوم أكون أحسن عشانك وعشانا. بوعدك إن حبي ليكي هيكبر مش هيقل، وإن احترامي ليكي وخوفي عليكي هيفضلوا دايمًا في أول أولوياتي 🤍</p>
+      <p>وبدعيلك من قلبي إن سنتك دي تكون سنة خير وفرحة ونجاح، تحققي فيها كل اللي نفسك فيه، وربنا يبعد عنك أي حزن أو تعب، ويخلي ضحكتك منوّرة وشك وقلبك على طول. ويا رب تكون سنة جديدة علينا احنا الاتنين، نقرب فيها أكتر، ونعمل ذكريات أحلى، ونعدي أي صعب واحنا ماسكين إيد بعض ومطمنين إننا مع بعض 💞🤲</p>
+
+      <h3>آخر كلمة… بحبك ♾️</h3>
+      <p>لو فضلت أكتب من هنا لبكرة مش هخلّص اللي جوايا ليكي، فهختصرها في أصدق كلمة عندي: <span class="hl">بحبك</span>. بحبك يا ضي عيني، بحبك يا حبيبة عمري، بحبك يا أغلى من روحي 💚 بحبك النهاردة وبكرة وبعد سنة وبعد عمر كله بإذن الله.</p>
+      <p>كل سنة وانتي طيبة يا أغلى من الدنيا 🎂 وكل سنة واحنا مع بعض 🎆 وعقبال مليون سنة وانتي منوّرة حياتي وقلبي ودنيتي كلها. وخليكي دايمًا فاكرة إن فيه حد بيحبك أوي، وبيفكر فيكي دايمًا، وبيتمنى يشوفك أسعد واحدة في الدنيا… والحد ده هو أنا 🤍</p>
+      <p class="sign">بحبك وهفضل احبك لحد اخر لحظة في عمري</p>
+      <div class="seal" aria-hidden="true">♥</div>
+    </article>
+  </section>
+
+  <section aria-label="ليه بحبك">
+    <div class="sec-head"><p class="script">reasons i love you</p><h2>ليه بحبك؟</h2>
+    <p>اقلبي كل كارت يا غالية… ورا كل واحد سبب مستخبي.</p></div>
+    <div class="reasons">
+      <button class="reason" type="button" aria-label="عشان نورك"><span class="reason-inner">
+        <span class="face front"><span class="g">♥</span><span class="rt">عشان نورك</span><span class="hint">اقلبي الكارت ✦</span></span>
+        <span class="face back"><span class="g">♥</span><span class="rb">مهما الدنيا ضلمت حواليا، وجودك بيطمني وبيفكرني إن لسه فيه حلو في الدنيا يا نور عيني.</span></span></span></button>
+      <button class="reason" type="button" aria-label="عشان مفيش زيك"><span class="reason-inner">
+        <span class="face front"><span class="g">✦</span><span class="rt">عشان مفيش زيك</span><span class="hint">اقلبي الكارت ✦</span></span>
+        <span class="face back"><span class="g">♥</span><span class="rb">حتة صغيرة وغالية ومفيش منها اتنين… وكل ما أشوفك قلبي يبتسم لوحده يا عمري.</span></span></span></button>
+      <button class="reason" type="button" aria-label="عشان ضحكتك"><span class="reason-inner">
+        <span class="face front"><span class="g">♥</span><span class="rt">عشان ضحكتك</span><span class="hint">اقلبي الكارت ✦</span></span>
+        <span class="face back"><span class="g">♥</span><span class="rb">ضحكتك بتفتح نفسي على الدنيا وبتنسيني أي تعب أو هم يا حبيبتي.</span></span></span></button>
+      <button class="reason" type="button" aria-label="عشان حنيتك"><span class="reason-inner">
+        <span class="face front"><span class="g">✦</span><span class="rt">عشان حنيتك</span><span class="hint">اقلبي الكارت ✦</span></span>
+        <span class="face back"><span class="g">♥</span><span class="rb">حنيتك عليا وكلامك اللي بييجي في وقته بيهدوني وبيحسسوني إني مش لوحدي أبدًا يا قلبي.</span></span></span></button>
+      <button class="reason" type="button" aria-label="عشان عينيكي"><span class="reason-inner">
+        <span class="face front"><span class="g">♥</span><span class="rt">عشان عينيكي</span><span class="hint">اقلبي الكارت ✦</span></span>
+        <span class="face back"><span class="g">♥</span><span class="rb">لما ببص في عينك بحس إني في دنيا تانية… دنيا مفيهاش غيري وغيرك يا روح قلبي.</span></span></span></button>
+      <button class="reason" type="button" aria-label="عشان انتي انتي"><span class="reason-inner">
+        <span class="face front"><span class="g">∞</span><span class="rt">عشان انتي… انتي</span><span class="hint">اقلبي الكارت ✦</span></span>
+        <span class="face back"><span class="g">♥</span><span class="rb">من غير أسباب ولا شروط… بحبك عشان انتي انتي، وبس يا كل ما ليا.</span></span></span></button>
+    </div>
+  </section>
+
+  <section aria-label="100 سبب بحبك">
+    <div class="sec-head"><p class="script">one hundred reasons</p><h2>100 سبب بحبك</h2>
+    <p>مية سبب من قلبي ليكي يا روحي… ولو خلصوا، هبدأ أعدّهم من الأول تاني.</p></div>
+    <ol class="hundred" id="hundredList"></ol>
+    <p class="hundred-count">ظهر <b id="hundredShown">0</b> من <b>100</b> سبب</p>
+    <div class="hundred-bar" aria-hidden="true"><i id="hundredFill"></i></div>
+    <div class="btn-row"><button class="cream-btn" id="hundredBtn" type="button">كمّلي الأسباب ♥</button></div>
+    <p id="hundredFinal">خلصت المية سبب… ولسه قلبي مليان أسباب تانية ما بتخلصش يا كل ما ليا ♥</p>
+  </section>
+
+  <section aria-label="مفاجآت صغيرة">
+    <div class="sec-head"><p class="script">little surprises</p><h2>مفاجآت على قد ضحكتك</h2>
+    <p>كل واحدة فيهم معمولة عشان أشوفك بتضحكي يا فرحة أيامي.</p></div>
+
+    <h3 class="sub-h" style="margin-top:0">اخدشي الكارت ده بصباعك ♥</h3>
+    <div class="scratch-wrap paper" id="scratchWrap">
+      <p class="secret">🫂 كسبتي حضن كبير أوي من دودي<small>صالح للاستخدام في أي وقت، ومالوش تاريخ انتهاء أبدًا يا روح قلبي</small></p>
+      <canvas id="scratch" aria-label="كارت خدش، امسحي عشان تشوفي المفاجأة"></canvas>
+    </div>
+    <p class="center"><button class="ghost-btn" id="scratchReveal" type="button">مش عارفة أخدش؟ اكشفيهولي</button></p>
+
+    <h3 class="sub-h">رسايل «افتحي لما…» ✉</h3>
+    <div class="letters">
+      <div>
+        <button class="letter-btn" type="button" data-p="pSad"><span class="env">✉</span> افتحي لما تكوني زعلانة <span class="arr">▾</span></button>
+        <div class="panel" id="pSad"><b>يا وردة قلبي…</b> لو زعلانة دلوقتي، عايزك تعرفي إن زعلك بيوجعني أنا كمان، وإنك مش لوحدك أبدًا. خدي نفس عميق وافتكري إن فيه حد بيحبك أوي وبيفكر فيكي طول الوقت، وإن أي حاجة مضايقاكي هتعدي زي ما كل حاجة بتعدي، وأنا جنبك فيها لحد ما تعدي 🤍</div>
+      </div>
+      <div>
+        <button class="letter-btn" type="button" data-p="pMiss"><span class="env">✉</span> افتحي لما أوحشك <span class="arr">▾</span></button>
+        <div class="panel" id="pMiss"><b>يا عمري…</b> لو وحشتك، فانتي كمان بتوحشيني في كل لحظة مش بشوفك فيها. افتحي الجواب ده واسمعي أغنيتنا وافتكريني، عشان أنا دايمًا بفتكرك. ومهما بعدنا أو الدنيا شغلتنا، قلبي دايمًا عندك انتي وبس ♥</div>
+      </div>
+      <div>
+        <button class="letter-btn" type="button" data-p="pSleep"><span class="env">✉</span> افتحي لما متعرفيش تنامي <span class="arr">▾</span></button>
+        <div class="panel" id="pSleep"><b>يا حتة من قلبي…</b> لو النوم مش جاي، غمضي عينيكي وافتكري إن بكرة يوم جديد حلو مستنيكي، وإن دودي بيحبك وبيتمنالك أحلى أحلام. تصبحي على خير يا أجمل ما في أيامي ✨</div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">مقياس حبي ليكي ♥</h3>
+    <div class="meter-card">
+      <p>دوسي على الزرار وخلي المقياس يقيس بحبك قد إيه يا أغلى الناس… بس خلي بالك، ممكن يبوظ من كتر الحب.</p>
+      <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
+      <div class="meter-pct" id="meterPct">0%</div>
+      <p class="meter-note" id="meterNote">لسه ماقسناش… دوسي وشوفي</p>
+      <button class="cream-btn" id="meterBtn" type="button">قيسي حبي ليكي</button>
+    </div>
+
+  </section>
+
+  <section aria-label="المفاجأة الأخيرة">
+    <div class="finale paper torn">
+      <div class="seal" aria-hidden="true">♥</div>
+      <p class="script">one last thing</p>
+      <h2>لسه فيه مفاجأة أخيرة</h2>
+      <p>دوسي على الزرار ده يا روحي… بس خلي بالك، اللي جاي من قلبي على طول.</p>
+      <div class="btn-row"><button class="wine-btn" id="surpriseBtn" type="button">دوسي هنا يا جميلة</button></div>
+      <div id="finalMsg">
+        <div class="love">بحبك يا روحي</div>
+        <p>كل سنة وانتي طيبة يا نور عيني، وسنة جديدة سعيدة علينا مع بعض، وعقبال مليون سنة وانتي منوّرة أيامي ودنيتي كلها يا حبيبتي.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="رحلة للقمر">
+    <div class="sec-head"><p class="script">a trip to the moon</p><h2>رحلة للقمر 🌙</h2>
+    <p>مفاجأة أخيرة على آخر الطريق يا روحي… دوسي على كل كوكب من الكواكب بالترتيب، لحد ما توصلي للقمر.</p></div>
+    <div class="moon-card">
+      <p class="moon-status" id="moonStatus" aria-live="polite">ابدئي من عطارد يا قمري… الرحلة مستنياكي ✦</p>
+      <p class="moon-progress" id="moonProgress">وصلتي لـ 0 من 8 كواكب</p>
+      <div class="trip-path" id="tripPath">
+        <svg class="trip-line" viewBox="0 0 100 1140" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M70 40 C58 84 38 104 26 152 C38 196 54 222 66 270 C54 314 42 340 30 388 C42 432 56 452 68 500 C56 552 40 586 28 634 C40 682 52 706 64 756 C52 802 44 824 32 872 C38 916 44 946 50 992" fill="none" stroke="rgba(244,234,219,.4)" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <button class="planet-btn p-mercury next" type="button" data-name="عطارد"><span class="planet" aria-hidden="true"></span><span class="p-name">عطارد</span></button>
+        <button class="planet-btn p-venus" type="button" data-name="الزهرة"><span class="planet" aria-hidden="true"></span><span class="p-name">الزهرة</span></button>
+        <button class="planet-btn p-earth" type="button" data-name="الأرض"><span class="planet" aria-hidden="true"></span><span class="p-name">الأرض</span></button>
+        <button class="planet-btn p-mars" type="button" data-name="المريخ"><span class="planet" aria-hidden="true"></span><span class="p-name">المريخ</span></button>
+        <button class="planet-btn p-jupiter" type="button" data-name="المشتري"><span class="planet" aria-hidden="true"></span><span class="p-name">المشتري</span></button>
+        <button class="planet-btn p-saturn" type="button" data-name="زحل"><span class="planet" aria-hidden="true"></span><span class="p-name">زحل</span></button>
+        <button class="planet-btn p-uranus" type="button" data-name="أورانوس"><span class="planet" aria-hidden="true"></span><span class="p-name">أورانوس</span></button>
+        <button class="planet-btn p-neptune" type="button" data-name="نبتون"><span class="planet" aria-hidden="true"></span><span class="p-name">نبتون</span></button>
+        <button class="planet-btn moon-btn" id="moonBtn" type="button" aria-label="القمر"><span class="planet" aria-hidden="true"></span><span class="p-name">القمر 🌙</span></button>
+      </div>
+      <!-- صورة القمر الكبيرة: لما الصورة توصل تتحط هنا مكان الـ slot -->
+      <figure class="moon-photo paper" id="moonPhoto">
+        <span class="seal" aria-hidden="true">♥</span>
+        <div class="slot"><span class="g">🌙</span><span class="s1">مكان صورة القمر الكبيرة</span><span class="s2">صورتك هنا هتنوّر الرحلة كلها يا روحي</span></div>
+        <figcaption>وصلتي للقمر… وطلع القمر انتي ♥</figcaption>
+      </figure>
+      <button class="ghost-btn moon-reset" id="moonReset" type="button">العبي الرحلة من الأول ✦</button>
+    </div>
+  </section>
+
+  <footer><span class="heart">♥</span> اتعملت بحب… عشانك انتي وبس <span class="heart">♥</span></footer>
+</main>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function $(id){return document.getElementById(id);}
+
+/* ---------- our song: «أنا بحبك» Bahaa Sultan, official YouTube embed ---------- */
+var VIDEO_ID="Qv1kMv3pVgc";
+var player=null,playerReady=false,wantPlay=false,playing=false,songError=false;
+function fmt(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+(s%60<10?"0":"")+(s%60);}
+function setSongUI(){
+  $("songBtn").textContent=playing?"❚❚":"▶";
+  $("musicLbl").textContent=playing?"أنا بحبك شغالة":"دوسي لتشغيل أنا بحبك";
+  $("musicIco").textContent=playing?"♥":"♡";
+}
+function startSong(){
+  wantPlay=true;
+  if(playerReady&&player){
+    try{
+      player.unMute();player.setVolume(100);
+      var st=player.getPlayerState();
+      if(st!==1){
+        if(st===-1||st===5||st===0)player.loadVideoById(VIDEO_ID,0);
+        player.playVideo();
+      }
+    }catch(e){}
+  }
+}
+function toggleSong(){
+  if(songError)return;
+  if(!playerReady){
+    wantPlay=true;setSongUI();
+    var cov=document.querySelector(".cover");
+    if(cov)cov.scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+    return;
+  }
+  if(playing){wantPlay=false;try{player.pauseVideo();}catch(e){}}
+  else startSong();
+}
+/* if autoplay was blocked, the next tap or scroll anywhere retries for real */
+function retrySong(){if(wantPlay&&!playing&&!songError)startSong();}
+document.addEventListener("pointerdown",retrySong,true);
+document.addEventListener("touchstart",retrySong,{capture:true,passive:true});
+addEventListener("scroll",retrySong,{passive:true});
+var playerInit=false;
+function initPlayer(){
+  if(playerInit||!(window.YT&&YT.Player))return;
+  playerInit=true;
+  player=new YT.Player("ytPlayer",{
+    events:{
+      onReady:function(){
+        playerReady=true;
+        try{
+          var fr=player.getIframe();
+          fr.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen");
+          $("timeTotal").textContent=fmt(player.getDuration());
+        }catch(e){}
+        if(wantPlay)startSong();
+      },
+      onStateChange:function(e){
+        if(e.data===YT.PlayerState.PLAYING){playing=true;setSongUI();}
+        else if(e.data===YT.PlayerState.PAUSED){playing=false;setSongUI();}
+        else if(e.data===YT.PlayerState.ENDED){
+          if(wantPlay){try{player.seekTo(0,true);player.playVideo();}catch(err){}}
+          else{playing=false;setSongUI();}
+        }
+      },
+      onError:function(){
+        songError=true;playing=false;setSongUI();
+        $("songNote").innerHTML='الأغنية مش راضية تشتغل هنا يا روحي… <a href="https://www.youtube.com/watch?v='+VIDEO_ID+'" target="_blank" rel="noopener">اسمعيها من هنا</a> وارجعي كملي الجواب.';
+      }
+    }
+  });
+}
+window.onYouTubeIframeAPIReady=initPlayer;
+initPlayer();
+var initTries=0,initTimer=setInterval(function(){
+  initPlayer();
+  if(playerInit||++initTries>40)clearInterval(initTimer);
+},250);
+setInterval(function(){
+  if(!playerReady||!player)return;
+  try{
+    var isPlaying=player.getPlayerState()===1;
+    if(isPlaying!==playing){playing=isPlaying;if(playing)wantPlay=true;setSongUI();}
+    var d=player.getDuration(),t=player.getCurrentTime();
+    if(d>0){$("progFill").style.width=(t/d*100)+"%";$("timeNow").textContent=fmt(t);$("timeTotal").textContent=fmt(d);}
+  }catch(e){}
+},500);
+$("songBtn").addEventListener("click",toggleSong);
+$("musicToggle").addEventListener("click",toggleSong);
+window.__songState=function(){return{ready:playerReady,playing:playing,wantPlay:wantPlay,error:songError,
+  state:(playerReady&&player)?player.getPlayerState():-99};};
+
+/* ---------- light celebration effects (run only on events) ---------- */
+var fw=$("fw"),fx=fw.getContext("2d"),parts=[],fwRun=false;
+function fwSize(){fw.width=innerWidth;fw.height=innerHeight;}
+fwSize();addEventListener("resize",fwSize);
+function launch(x,y){
+  var cols=["#f4eadb","#e8cf9f","#d98a94","#b03040","#ffffff"];
+  var c=cols[Math.floor(Math.random()*cols.length)];
+  for(var k=0;k<42;k++){var a=Math.random()*Math.PI*2,v=1.5+Math.random()*3.8;
+    parts.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1,life:1,c:c});}
+  if(!fwRun){fwRun=true;requestAnimationFrame(fwTick);}
+}
+function fwTick(){
+  fx.clearRect(0,0,fw.width,fw.height);
+  parts=parts.filter(function(p){return p.life>0;});
+  for(var i=0;i<parts.length;i++){var p=parts[i];
+    p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.life-=.013;
+    fx.globalAlpha=Math.max(0,p.life);fx.fillStyle=p.c;
+    fx.beginPath();fx.arc(p.x,p.y,2,0,7);fx.fill();}
+  fx.globalAlpha=1;
+  if(parts.length)requestAnimationFrame(fwTick);
+  else{fwRun=false;fx.clearRect(0,0,fw.width,fw.height);}
+}
+function fireworks(n){
+  if(reduced)return;
+  for(var m=0;m<n;m++)(function(m){
+    setTimeout(function(){launch(innerWidth*(.18+Math.random()*.64),innerHeight*(.16+Math.random()*.36));},m*320);
+  })(m);
+}
+function burst(n){
+  if(reduced)return;
+  var g=["♥","✦","🤍"];
+  for(var j=0;j<n;j++){
+    var h=document.createElement("span");h.className="rise";
+    h.textContent=g[Math.floor(Math.random()*g.length)];
+    h.style.left=(4+Math.random()*90)+"vw";
+    h.style.fontSize=(13+Math.random()*15)+"px";
+    h.style.color=Math.random()<.5?"#d98a94":"#f4eadb";
+    h.style.animationDuration=(4+Math.random()*3)+"s";
+    document.body.appendChild(h);
+    (function(h){setTimeout(function(){h.remove();},7600);})(h);
+  }
+}
+
+/* ---------- counters ---------- */
+var start=new Date(2024,7,3);
+function set(id,v){$(id).textContent=v;}
+function tick(){
+  var now=new Date(),diff=Math.max(0,Math.floor((now-start)/1000));
+  set("cDays",Math.floor(diff/86400).toLocaleString("ar-EG"));
+  set("cHours",Math.floor(diff%86400/3600));
+  set("cMins",Math.floor(diff%3600/60));
+  set("cSecs",diff%60);
+  var d=new Date(start),y=0,mo=0,t;
+  while(true){t=new Date(d);t.setFullYear(t.getFullYear()+1);if(t<=now){d=t;y++;}else break;}
+  while(true){t=new Date(d);t.setMonth(t.getMonth()+1);if(t<=now){d=t;mo++;}else break;}
+  var dd=Math.floor((now-d)/86400000);
+  $("ymText").textContent=(y?y+" سنة و":"")+mo+" شهر و"+dd+" يوم";
+  var next=new Date(now.getFullYear()+1,0,1);
+  var cd=Math.max(0,Math.floor((next-now)/1000));
+  set("cdDays",Math.floor(cd/86400));set("cdHours",Math.floor(cd%86400/3600));
+  set("cdMins",Math.floor(cd%3600/60));set("cdSecs",cd%60);
+  if(now.getMonth()===0&&now.getDate()===1)
+    $("cdTitle").textContent="النهاردة عيد ميلادك وبداية السنة الجديدة مع بعض يا نجمة أيامي… كل سنة وانتي طيبة يا روحي.";
+}
+tick();setInterval(tick,1000);
+
+/* rotating sweet lines */
+var phrases=["كل سنة وانتي نور أيامي يا عمري ♥","سنة جديدة… وانتي أجمل ما فيها يا حبيبتي ✦",
+  "من 3 / 8 / 2024 وقلبي اختارك ومكمل معاكي يا كل ما ليا",
+  "بحبك يا روح قلبي، النهاردة وكل يوم"];
+var pi=0,phraseEl=$("phrase");
+if(!reduced)setInterval(function(){
+  phraseEl.classList.add("fade");
+  setTimeout(function(){pi=(pi+1)%phrases.length;phraseEl.textContent=phrases[pi];phraseEl.classList.remove("fade");},520);
+},4200);
+
+/* ---------- cake ---------- */
+var candlesBox=$("candles"),lit=5;
+function smokeHeart(candle){
+  if(reduced)return;
+  var wrap=document.createElement("span");wrap.className="smoke-wrap";wrap.setAttribute("aria-hidden","true");
+  for(var i=0;i<7;i++){
+    var puff=document.createElement("span");puff.className="smoke-puff";
+    var size=9+i*2.2;
+    puff.style.width=size+"px";puff.style.height=size+"px";
+    puff.style.marginLeft=((i%3)-1)*5+"px";
+    puff.style.setProperty("--curl",(i%2?1:-1)*(8+i*2)+"px");
+    puff.style.animationDelay=(i*0.11)+"s";
+    wrap.appendChild(puff);
+  }
+  var heart=document.createElement("span");heart.className="smoke-heart";
+  heart.innerHTML='<svg viewBox="0 0 100 90" width="88" height="80" aria-hidden="true">'
+    +'<path class="wisp" d="M50 82 C20 58 8 40 8 26 C8 12 18 4 30 4 C40 4 47 10 50 18 C53 10 60 4 70 4 C82 4 92 12 92 26 C92 40 80 58 50 82 Z"/>'
+    +'<path d="M50 82 C20 58 8 40 8 26 C8 12 18 4 30 4 C40 4 47 10 50 18 C53 10 60 4 70 4 C82 4 92 12 92 26 C92 40 80 58 50 82 Z"/></svg>';
+  wrap.appendChild(heart);
+  candle.appendChild(wrap);
+  setTimeout(function(){wrap.remove();},2950);
+}
+function extinguish(candle){
+  if(candle.classList.contains("out"))return;
+  candle.classList.add("out");lit--;smokeHeart(candle);checkCandles();
+}
+for(var c=0;c<5;c++){
+  var b=document.createElement("button");b.type="button";b.className="candle";
+  b.setAttribute("aria-label","شمعة، دوسي عشان تطفيها");
+  b.innerHTML='<span class="flame"></span><span class="wick"></span><span class="stick"></span>';
+  b.addEventListener("click",function(){extinguish(this);});
+  candlesBox.appendChild(b);
+}
+function checkCandles(){
+  if(lit===0){$("wishMsg").classList.add("show");fireworks(4);burst(12);}
+}
+$("blowBtn").addEventListener("click",function(){
+  var cs=candlesBox.children;
+  for(var k=0;k<cs.length;k++)(function(k){
+    setTimeout(function(){extinguish(cs[k]);},k*240);
+  })(k);
+});
+$("relightBtn").addEventListener("click",function(){
+  var cs=candlesBox.children;lit=cs.length;
+  for(var k=0;k<cs.length;k++){cs[k].classList.remove("out");
+    cs[k].querySelectorAll(".smoke-wrap").forEach(function(w){w.remove();});}
+  $("wishMsg").classList.remove("show");
+});
+
+/* ---------- reasons / letters ---------- */
+document.querySelectorAll(".reason").forEach(function(r){
+  r.addEventListener("click",function(){r.classList.toggle("open");});
+});
+document.querySelectorAll(".letter-btn").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var p=$(btn.getAttribute("data-p")),wasOpen=p.classList.contains("show");
+    document.querySelectorAll(".panel").forEach(function(x){x.classList.remove("show");});
+    document.querySelectorAll(".letter-btn").forEach(function(x){x.classList.remove("open");});
+    if(!wasOpen){p.classList.add("show");btn.classList.add("open");burst(4);}
+  });
+});
+
+/* ---------- scratch card ---------- */
+var sc=$("scratch"),sctx=sc.getContext("2d"),scratching=false,scDone=false,lastCheck=0;
+function paintScratch(){
+  var r=sc.getBoundingClientRect();
+  if(r.width<10)return;
+  sc.width=r.width;sc.height=r.height;
+  var g=sctx.createLinearGradient(0,0,r.width,r.height);
+  g.addColorStop(0,"#8a3a3a");g.addColorStop(.45,"#5e1c21");g.addColorStop(.6,"#7a2b32");g.addColorStop(1,"#471418");
+  sctx.globalCompositeOperation="source-over";
+  sctx.fillStyle=g;sctx.fillRect(0,0,r.width,r.height);
+  sctx.fillStyle="#f4eadb";sctx.textAlign="center";
+  sctx.font='700 22px "IBM Plex Sans Arabic",sans-serif';
+  sctx.fillText("اخدشي هنا يا حلوة ♥",r.width/2,r.height/2-4);
+  sctx.font='600 14.5px "IBM Plex Sans Arabic",sans-serif';
+  sctx.fillText("فيه مفاجأة مستخبية تحت الختم ده",r.width/2,r.height/2+28);
+  sctx.globalCompositeOperation="destination-out";
+}
+function revealScratch(){
+  if(scDone)return;scDone=true;
+  sc.style.transition="opacity .6s ease";sc.style.opacity="0";
+  setTimeout(function(){sc.style.display="none";},650);
+  burst(10);
+}
+function scratchAt(e){
+  var r=sc.getBoundingClientRect();
+  sctx.beginPath();sctx.arc(e.clientX-r.left,e.clientY-r.top,30,0,7);sctx.fill();
+  var now=Date.now();
+  if(now-lastCheck>350){
+    lastCheck=now;
+    try{
+      var img=sctx.getImageData(0,0,sc.width,sc.height).data,clear=0,total=0;
+      for(var k=3;k<img.length;k+=240){total++;if(img[k]===0)clear++;}
+      if(total&&clear/total>.42)revealScratch();
+    }catch(err){}
+  }
+}
+sc.addEventListener("pointerdown",function(e){scratching=true;scratchAt(e);});
+sc.addEventListener("pointermove",function(e){if(scratching)scratchAt(e);});
+addEventListener("pointerup",function(){scratching=false;});
+$("scratchReveal").addEventListener("click",revealScratch);
+requestAnimationFrame(paintScratch);
+
+/* ---------- love meter ---------- */
+var meterDone=false;
+$("meterBtn").addEventListener("click",function(){
+  var fill=$("meterFill"),pct=$("meterPct"),note=$("meterNote"),t0=null;
+  fill.style.width="100%";
+  function stepFn(ts){
+    if(!t0)t0=ts;
+    var p=Math.min(1,(ts-t0)/1750);
+    pct.textContent=Math.floor(p*999)+"%";
+    if(p<.35)note.textContent="بيقيس… استني يا دلوعتي";
+    else if(p<.75)note.textContent="الرقم بيعدي بسرعة أوي…";
+    else if(p<1)note.textContent="المقياس قرب يبوظ من كتر الحب";
+    else{
+      pct.textContent="999% + ∞";
+      note.textContent="المقياس باظ يا عيوني… حبي ليكي مالوش آخر.";
+      if(!meterDone){meterDone=true;burst(14);fireworks(3);}
+      return;
+    }
+    requestAnimationFrame(stepFn);
+  }
+  requestAnimationFrame(stepFn);
+});
+
+/* ---------- photo stack: tap or swipe, loops ---------- */
+(function(){
+  var stack=$("photoStack");if(!stack)return;
+  var cards=Array.prototype.slice.call(stack.querySelectorAll(".stack-card"));
+  var n=cards.length,cur=0,busy=false,dirFlip=1;
+  function tilt(i){return i%2===0?-3:2.5;}
+  function layout(skip){
+    cards.forEach(function(card,i){
+      if(card===skip)return;
+      var rel=(i-cur+n)%n;
+      card.style.zIndex=String(n-rel);
+      if(rel===0){card.style.transform="rotate("+tilt(i)+"deg)";card.style.opacity="1";}
+      else if(rel===1){card.style.transform="translate(16px,10px) rotate(5deg) scale(.97)";card.style.opacity="1";}
+      else if(rel===2){card.style.transform="translate(-16px,18px) rotate(-6deg) scale(.94)";card.style.opacity="1";}
+      else{card.style.transform="translateY(24px) scale(.9)";card.style.opacity="0";}
+    });
+    $("stackNow").textContent=String(cur+1);
+  }
+  function advance(dir){
+    if(busy||n<2)return;busy=true;
+    var front=cards[cur];
+    front.style.zIndex="99";
+    front.style.transform="translateX("+(dir*135)+"%) rotate("+(dir*18)+"deg)";
+    front.style.opacity="0";
+    cur=(cur+1)%n;
+    layout(front);
+    setTimeout(function(){layout(null);busy=false;},480);
+  }
+  var startX=null,startY=null,dragging=false;
+  stack.addEventListener("pointerdown",function(e){
+    if(busy)return;startX=e.clientX;startY=e.clientY;dragging=true;
+    try{stack.setPointerCapture(e.pointerId);}catch(err){}
+  });
+  stack.addEventListener("pointermove",function(e){
+    if(!dragging||startX===null||busy)return;
+    var dx=e.clientX-startX;
+    if(Math.abs(dx)<4)return;
+    var front=cards[cur];
+    front.style.transition="none";
+    front.style.transform="translateX("+dx+"px) rotate("+(tilt(cur)+dx/16)+"deg)";
+  });
+  function endDrag(e){
+    if(!dragging)return;dragging=false;
+    var dx=(startX===null?0:e.clientX-startX);
+    startX=null;startY=null;
+    cards[cur].style.transition="";
+    if(Math.abs(dx)>60)advance(dx>0?1:-1);
+    else if(Math.abs(dx)<8){dirFlip=-dirFlip;advance(dirFlip);}
+    else layout(null);
+  }
+  stack.addEventListener("pointerup",endDrag);
+  stack.addEventListener("pointercancel",function(){dragging=false;startX=null;cards[cur].style.transition="";layout(null);});
+  stack.addEventListener("keydown",function(e){
+    if(e.key==="Enter"||e.key===" "||e.key==="ArrowLeft"||e.key==="ArrowRight"){
+      e.preventDefault();dirFlip=-dirFlip;advance(e.key==="ArrowRight"?1:dirFlip);
+    }
+  });
+  layout(null);
+})();
+
+/* ---------- 100 reasons, from Dody to her, revealed 10 at a time ---------- */
+var reasons100=[
+"لما ببص في عينك بحس إني في دنيا تانية، دنيا مفيهاش غيري وغيرك.",
+"عشان وجودك بيخلي قلبي مطمن حتى والدنيا حواليا دوشة.",
+"عشان انتي حتة البشتاسيو بتاعتي، الحتة الصغيرة الغالية اللي مفيش منها اتنين.",
+"عشان انتي القمر بتاعي، بتنوري أيامي حتى وهي ضلمة.",
+"ضحكتك بتفتح نفسي على الدنيا وبتنسيني أي تعب.",
+"صوتك بيهديني حتى وأنا متعصب ومضغوط.",
+"حنيتك عليا بتخليني أحس إني مش لوحدي أبدًا.",
+"كلامك بييجي في وقته دايمًا، كأنك حاسة بيا من غير ما أتكلم.",
+"لما بتزعلي زعل صغير، بلاقي نفسي بجري أصالحك قبل ما تزعلي بجد.",
+"وجودك في يومي بيخلي اليوم العادي يبقى يوم حلو.",
+"عشان أول حاجة بفكر فيها لما بصحى هي انتي.",
+"وآخر حاجة بتيجي في بالي قبل ما أنام هي انتي برضه.",
+"عشان بحب أشاركك الحاجات التافهة قبل الحاجات المهمة.",
+"ضحكتك وهي طالعة من قلبك أحلى صوت سمعته في حياتي.",
+"عشان بتسمعيني للآخر من غير ما تحكمي عليا.",
+"عشان معاكي بحس إني على طبيعتي، مش محتاج أمثل ولا أخبي.",
+"دلعك بيخطف قلبي كل مرة كأنها أول مرة.",
+"عشان بتفرحي لفرحتي كأنها فرحتك انتي بالظبط.",
+"وبتزعلي لزعلي وبتحاولي تخففي عني على طول.",
+"عشان اسمك لوحده بيطمني لما بشوفه على الموبايل.",
+"عشان من يوم 3 / 8 / 2024 والأيام بقى ليها معنى.",
+"عشان كل ذكرى معاكي بتتحفر في قلبي وما بتتنسيش.",
+"عشان بحب طريقتك وانتي بتحكيلي عن يومك.",
+"عشان عينيكي فيها كلام كتير من غير ما تنطقي.",
+"عشان قلبك أبيض ونيتك صافية دايمًا.",
+"عشان بتخافي عليا وبتسألي عني حتى في أبسط الحاجات.",
+"عشان وجودك بيخليني عايز أبقى أحسن نسخة من نفسي.",
+"عشان بتشجعيني أكمل حتى وأنا حاسس إني تعبت.",
+"عشان كلمة منك ممكن تصلح يومي كله.",
+"عشان معاكي الضحك بييجي لوحده من غير سبب.",
+"عشان بحب زعلك الصغير ودلعك وانتي بتصالحيني.",
+"عشان انتي راحتي بعد يوم طويل وتعب كتير.",
+"عشان بحس بالأمان وأنا بتكلم معاكي عن أي حاجة.",
+"عشان بتفهميني من نظرة واحدة بس.",
+"عشان مفيش حد في الدنيا شبهك ولا هيبقى شبهك.",
+"عشان حبك علمني إن الحب أفعال صغيرة كل يوم.",
+"عشان بتستنيني وبتطمني عليا لما بتأخر.",
+"عشان صوت ضحكتك بيعدي في قلبي قبل ودني.",
+"عشان بحب أسمعك وانتي بتضحكي على كلامي حتى لو مش بيضحك.",
+"عشان انتي أجمل صدفة حصلت في عمري كله.",
+"عشان كل مرة بشوفك بحس نفس إحساس أول مرة.",
+"عشان بتخلي الحاجات البسيطة ليها طعم تاني.",
+"عشان قلبك كبير وبيسامح بسرعة.",
+"عشان بتحبي الخير لغيرك وده بيخليني فخور بيكي.",
+"عشان وجودك جنبي بيقويني قدام أي ظرف.",
+"عشان بحب طريقة كلامك ودلعك في كل كلمة.",
+"عشان انتي أول حد بجري عليه لما بيحصل حاجة حلوة.",
+"وانتي أول حد بفكر فيه لما الدنيا بتضيق بيا.",
+"عشان معاكي الوقت بيعدي بسرعة وما بحسش بيه.",
+"عشان وصلنا لخمسين سبب ولسه حبي ليكي بيكبر كل يوم.",
+"عشان بحب أشوفك مبسوطة أكتر ما بحب أشوف نفسي مبسوط.",
+"عشان فرحتك عندي أهم من أي حاجة تانية.",
+"عشان بتطمنيني بكلمة واحدة بس: أنا جنبك.",
+"عشان بحب عينيكي وهي بتلمع وانتي بتضحكي.",
+"عشان انتي النور اللي دخل حياتي من غير ما يستأذن.",
+"عشان كل أغنية حلوة بسمعها بفتكرك على طول.",
+"عشان بحب أتخيل مستقبلي وانتي فيه في كل صورة.",
+"عشان وعدي ليكي إني أفضل جنبك في الحلوة والمرة.",
+"عشان بتخليني أضحك حتى وأنا في أسوأ حالاتي.",
+"عشان حنيتك بتعالج تعب محدش شايفه غيرك.",
+"عشان بحب أسمع اسمي منك انتي بالذات.",
+"عشان دلعك ليا بيخليني أنسى الدنيا كلها.",
+"عشان انتي سر سعادتي اللي مش عايز حد يشاركني فيه.",
+"عشان كل يوم معاكي بيبقى ذكرى جديدة حلوة.",
+"عشان بتسمعيني حتى لو الكلام طويل ومش مترتب.",
+"عشان بحس إن قلبي اختار صح يوم ما اختارك.",
+"عشان مفيش يوم بيعدي من غير ما أدعيلك فيه.",
+"عشان ضحكتك بتصلح مزاجي أسرع من أي حاجة.",
+"عشان انتي الحتة الحلوة في كل أيامي الصعبة.",
+"عشان بحبك في كل حالاتك: ضحكك وزعلك ودلعك وسكوتك.",
+"عشان وجودك بيخلي الدنيا كلها أدفى وأهدى.",
+"عشان بتفكريني دايمًا إن اللي جاي أحلى بإذن الله.",
+"عشان بحب أشاركك حتى أكلي المفضل… ولو إن البيتزا خط أحمر، بس ليكي انتي بس.",
+"عشان عيد ميلادك بييجي مع السنة الجديدة، كأن الدنيا بتحتفل بيكي معايا.",
+"عشان من يوم ما اتولدتي والدنيا بقى فيها نور زيادة.",
+"عشان بحب أشوفك ناجحة ومبسوطة وببقى فخور بيكي دايمًا.",
+"عشان كلامك بيطبطب عليا من غير ما تاخدي بالك.",
+"عشان انتي أماني وراحتي وضحكتي في نفس الوقت.",
+"عشان كل مرة بنتكلم بحس إن قلبي بيقرب منك أكتر.",
+"عشان حبي ليكي مش بيقل مع الوقت، ده بيزيد وبيكبر.",
+"عشان بحب تفاصيلك الصغيرة اللي محدش بياخد باله منها غيري.",
+"عشان انتي أول دعوة بدعيها لنفسي ولينا مع بعض.",
+"عشان معاكي بحس إن العمر كله مش كفاية.",
+"عشان ضحكتك هي الموسيقى اللي قلبي بيحب يسمعها.",
+"عشان بتخليني أحب الحياة أكتر عشان انتي فيها.",
+"عشان مفيش كلام في الدنيا يوصف غلاوتك عندي.",
+"عشان انتي حبيبتي وصحبتي وراحة قلبي في نفس الوقت.",
+"عشان كل مرة بقول بحبك بحس إنها قليلة عليكي.",
+"عشان وجودك علمني معنى إن حد يبقى كل دنيتك.",
+"عشان لسه فاضل عشرة أسباب بس… وقلبي مليان أكتر من مية.",
+"عشان بحبك النهاردة أكتر من امبارح، وبكرة أكتر من النهاردة.",
+"عشان انتي السبب اللي بيخليني أعافر وأكمل مهما تعبت.",
+"عشان نفسي أعوضك عن كل مرة الظروف منعتني أفرحك فيها.",
+"عشان وعدي إن اللي جاي أحلى، وانتي هتشوفي ده بنفسك.",
+"عشان بحبك حب مالوش آخر ولا تاريخ انتهاء.",
+"عشان انتي أغلى ما ليا في الدنيا كلها.",
+"عشان قلبي من يوم ما عرفك وهو مش عايز غيرك.",
+"عشان كل سبب من المية دول حقيقي وطالع من قلبي.",
+"عشان لو خلصت الأسباب، حبي ليكي مش هيخلص أبدًا.",
+"وآخر سبب… إني بحبك، وهفضل أحبك لحد آخر لحظة في عمري."
+];
+var shown100=0;
+function showReasons(){
+  var list=$("hundredList"),next=Math.min(reasons100.length,shown100+10);
+  for(var i=shown100;i<next;i++){
+    var li=document.createElement("li");
+    li.style.animationDelay=((i-shown100)*70)+"ms";
+    var n=document.createElement("span");n.className="n";n.textContent=i+1;
+    var t=document.createElement("span");t.textContent=reasons100[i];
+    li.appendChild(n);li.appendChild(t);list.appendChild(li);
+  }
+  shown100=next;
+  $("hundredShown").textContent=shown100;
+  $("hundredFill").style.width=shown100+"%";
+  if(shown100>=reasons100.length){
+    $("hundredBtn").style.display="none";
+    $("hundredFinal").classList.add("show");
+    burst(16);fireworks(4);
+  }
+}
+$("hundredBtn").addEventListener("click",showReasons);
+showReasons();
+
+/* ---------- trip to the moon: tap every planet, then the moon ---------- */
+(function(){
+  var planets=Array.prototype.slice.call(document.querySelectorAll("#tripPath .planet-btn:not(.moon-btn)"));
+  var moonBtn=$("moonBtn"),status=$("moonStatus"),progress=$("moonProgress"),
+      photo=$("moonPhoto"),reset=$("moonReset");
+  if(!planets.length||!moonBtn)return;
+  var lines=[
+    "عدّينا عطارد يا روحي… أول خطوة ناحية قمري ✦",
+    "والزهرة كمان… نورك بيقرب مع كل كوكب يا حبيبتي",
+    "الأرض من فوق حلوة، بس انتي أحلى ما فيها يا عمري",
+    "المريخ ورّانا… كمّلي، القمر قرب أوي",
+    "المشتري الكبير عدّى، وغلاوتك عندي أكبر منه",
+    "زحل وحلقاته عدّوا… ولسه ضحكتك منوّرة الطريق",
+    "أورانوس خلاص… فاضل كوكب واحد بس يا دلوعتي",
+    "نبتون آخر كوكب… وصلتي يا روحي، دوسي على القمر 🌙"
+  ];
+  var step=0,moonOpen=false;
+  function refresh(){
+    planets.forEach(function(btn,i){
+      btn.classList.toggle("visited",i<step);
+      btn.classList.toggle("next",i===step);
+      btn.setAttribute("aria-label","كوكب "+btn.getAttribute("data-name")+(i<step?"، عدّيناه":i===step?"، دوسي عليه":"، لسه دوره جاي"));
+    });
+    progress.textContent="وصلتي لـ "+step+" من "+planets.length+" كواكب";
+    moonBtn.classList.toggle("unlocked",step>=planets.length);
+    moonBtn.setAttribute("aria-label",step>=planets.length?"القمر، دوسي عليه يا روحي":"القمر، لسه مقفول لحد ما تخلصي الكواكب");
+  }
+  function nudge(btn,msg){
+    status.textContent=msg;
+    btn.classList.remove("wrong");void btn.offsetWidth;btn.classList.add("wrong");
+  }
+  planets.forEach(function(btn,i){
+    btn.addEventListener("click",function(){
+      if(i<step){status.textContent="الكوكب ده عدّيناه خلاص يا روحي… كمّلي للي بعده ✦";return;}
+      if(i>step){nudge(btn,"لسه بدري على "+btn.getAttribute("data-name")+" يا قمري… دوسي على "+planets[step].getAttribute("data-name")+" الأول");return;}
+      step++;
+      status.textContent=lines[i];
+      refresh();
+      burst(4);
+      if(step>=planets.length)fireworks(3);
+    });
+  });
+  moonBtn.addEventListener("click",function(){
+    if(step<planets.length){
+      nudge(moonBtn,"القمر مستنيكي يا روحي… فاضل "+(planets.length-step)+" كوكب وتوصليله 🌙");
+      return;
+    }
+    if(moonOpen){burst(10);return;}
+    moonOpen=true;
+    status.textContent="وصلتي للقمر يا روحي… وطلع القمر انتي ♥";
+    photo.classList.add("show");
+    reset.classList.add("show");
+    fireworks(7);burst(22);
+    setTimeout(function(){
+      photo.scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+    },420);
+  });
+  reset.addEventListener("click",function(){
+    step=0;moonOpen=false;
+    photo.classList.remove("show");
+    reset.classList.remove("show");
+    status.textContent="ابدئي من عطارد يا قمري… الرحلة مستنياكي ✦";
+    refresh();
+    $("tripPath").scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+  });
+  refresh();
+})();
+
+/* ---------- finale ---------- */
+$("surpriseBtn").addEventListener("click",function(){
+  $("finalMsg").classList.add("show");
+  fireworks(7);burst(22);
+});
+
+/* ---------- password gate: on-screen digits only, never the phone keyboard.
+   The tap that opens it also starts our song. ---------- */
+var reveal=$("reveal"),revealDone=false;
+function dismissReveal(){
+  if(revealDone||reveal.hidden)return;
+  revealDone=true;
+  reveal.classList.add("leave");
+  document.body.classList.remove("locked");
+  $("musicToggle").classList.add("show");
+  setTimeout(function(){reveal.hidden=true;reveal.classList.remove("show","leave","ready","crumpling");paintScratch();},650);
+}
+/* The letter stays until she herself taps to remove it; then it crumples
+   into a ball and flies off to the side. No timers dismiss it. */
+$("revealContinue").addEventListener("click",function(){
+  if(revealDone||reveal.hidden||!reveal.classList.contains("ready"))return;
+  reveal.classList.add("crumpling");
+  $("letterPaper").classList.add("crumpling");
+  setTimeout(function(){burst(12);},950);
+  setTimeout(dismissReveal,reduced?80:1250);
+});
+var hint=$("passHint"),tries=0,pin="",gateOpen=false;
+var pinDots=$("pinDots").children;
+function renderPin(){
+  for(var i=0;i<pinDots.length;i++)pinDots[i].className=i<pin.length?"on":"";
+  $("pinDots").setAttribute("aria-label",pin.length?("كتبتي "+pin.length+" أرقام"):"لسه مكتبتيش أرقام");
+}
+function pressKey(k){
+  if(gateOpen)return;
+  if(k==="back")pin=pin.slice(0,-1);
+  else if(k==="clear")pin="";
+  else if(pin.length<8)pin+=k;
+  renderPin();
+}
+$("keypad").addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("[data-k]"):null;
+  if(b)pressKey(b.getAttribute("data-k"));
+});
+addEventListener("keydown",function(e){
+  if(gateOpen)return;
+  if(/^[0-9]$/.test(e.key))pressKey(e.key);
+  else if(e.key==="Backspace")pressKey("back");
+  else if(e.key==="Enter")tryOpen();
+});
+function tryOpen(){
+  if(gateOpen)return;
+  if(pin==="03082024"||pin==="382024"||pin==="0308"||pin==="3824"){
+    gateOpen=true;
+    startSong();
+    reveal.hidden=false;
+    void reveal.offsetWidth;
+    reveal.classList.add("show");
+    $("gate").classList.add("open");
+    fireworks(5);
+    setTimeout(function(){burst(18);},1400);
+    setTimeout(function(){$("gate").style.display="none";},700);
+    /* envelope opens and the letter slides out; the remove button
+       appears only once the letter is fully out and readable */
+    setTimeout(function(){
+      reveal.classList.add("ready");
+      try{$("revealContinue").focus({preventScroll:true});}catch(e){}
+    },reduced?150:4400);
+  }else{
+    tries++;
+    var box=$("gateIn");
+    box.classList.remove("shake");void box.offsetWidth;box.classList.add("shake");
+    hint.textContent=tries<2?"مش ده يا شطورة… فكري في أول يوم لينا مع بعض.":
+      tries<3?"تلميح أقرب: يوم وشهر وسنة بدايتنا، أرقام بس.":
+      "آخر تلميح يا ذكية: بدأنا 3 / 8 / 2024… دوسيها أرقام ورا بعض.";
+    pin="";renderPin();
+  }
+}
+$("openBtn").addEventListener("click",tryOpen);
+renderPin();
+setSongUI();
+})();
+</script>
+</body>
+</html>
